@@ -1,0 +1,13 @@
+I've updated `knowledge.md` with today's findings on video openings, and it's now about 75 lines.
+
+- **Openings:** I added that the topic promised by the title should come within 30 seconds and that the opening should state a common belief and then overturn it. I also added a 50/50 two-choice question with a pause after it, holding the full answer back until later, a single promise as the preview, and plain spoken language in the opening.
+- **Pre-export checks:** I added four fix rules for the opening:
+  - The title's key point must be said within 30 seconds.
+  - The title's question must come by 45 seconds.
+  - The intro must not run past 60 seconds.
+  - The first 30 seconds can hold at most one number or organization/survey name.
+- **Other sections:** I added smaller items under structure, numbers, figures and topics/titles. The change log has a new entry for 2026-12-10.
+
+Your feedback section and the established items that come from you are unchanged.
+
+--- stderr ---

@@ -1,0 +1,44 @@
+name: daily-learn
+# 毎日の継続調査（解説動画の作り方のノウハウを docs/knowledge.md に蓄積）。動画の前に走らせる。
+on:
+  schedule:
+    - cron: "13 17 * * *"   # 02:13 JST
+  workflow_dispatch: {}
+
+concurrency:
+  group: daily-learn
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TZ: Asia/Tokyo
+      PYTHONIOENCODING: utf-8
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: 準備
+        run: |
+          pip install -q -r requirements.txt
+          npm install -g @anthropic-ai/claude-code > /dev/null
+      - name: 調査
+        run: python pipeline/learn.py
+      - name: 記録を保存
+        if: always()
+        run: |
+          rm -f state/lock
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs research/daily
+          git diff --cached --quiet && exit 0
+          git commit -q -m "learn: $(date +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

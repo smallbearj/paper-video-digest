@@ -1,0 +1,63 @@
+{
+  "_comment": "tier: A=最上位(総合5大誌) B=労働・人事・応用ミクロの主要誌 C=準主要・HRM/経営/オペレーション。w=選定時の加点。ISSNはCrossrefで存在確認済み(2026-12-06)。issnは[印刷,電子]の順で、結果が得られた最初のものを使う。",
+  "journals": [
+    {"name": "American Economic Review", "issn": ["0002-8282"], "tier": "A", "w": 3},
+    {"name": "Econometrica", "issn": ["0012-9682", "1468-0262"], "tier": "A", "w": 3},
+    {"name": "Journal of Political Economy", "issn": ["0022-3808"], "tier": "A", "w": 3},
+    {"name": "Quarterly Journal of Economics", "issn": ["0033-5533"], "tier": "A", "w": 3},
+    {"name": "Review of Economic Studies", "issn": ["0034-6527"], "tier": "A", "w": 3},
+
+    {"name": "Journal of Labor Economics", "issn": ["0734-306X"], "tier": "B", "w": 3},
+    {"name": "Journal of Human Resources", "issn": ["0022-166X"], "tier": "B", "w": 2},
+    {"name": "ILR Review", "issn": ["0019-7939"], "tier": "B", "w": 3},
+    {"name": "Labour Economics", "issn": ["0927-5371"], "tier": "B", "w": 2},
+    {"name": "Journal of the European Economic Association", "issn": ["1542-4766"], "tier": "B", "w": 2},
+    {"name": "Review of Economics and Statistics", "issn": ["0034-6535"], "tier": "B", "w": 2},
+    {"name": "AEJ: Applied Economics", "issn": ["1945-7782"], "tier": "B", "w": 3},
+    {"name": "AEJ: Economic Policy", "issn": ["1945-7731"], "tier": "B", "w": 2},
+    {"name": "AEJ: Microeconomics", "issn": ["1945-7669"], "tier": "B", "w": 2},
+    {"name": "AER: Insights", "issn": ["2640-205X"], "tier": "B", "w": 2},
+    {"name": "Economic Journal", "issn": ["0013-0133"], "tier": "B", "w": 2},
+    {"name": "Journal of Economic Perspectives", "issn": ["0895-3309"], "tier": "B", "w": 2},
+    {"name": "Journal of Economic Literature", "issn": ["0022-0515"], "tier": "B", "w": 1},
+    {"name": "RAND Journal of Economics", "issn": ["0741-6261"], "tier": "B", "w": 2},
+    {"name": "Journal of Law, Economics, and Organization", "issn": ["8756-6222"], "tier": "B", "w": 3},
+    {"name": "Management Science", "issn": ["0025-1909"], "tier": "B", "w": 2},
+    {"name": "Quantitative Economics", "issn": ["1759-7331", "1759-7323"], "tier": "B", "w": 1},
+    {"name": "Journal of Econometrics", "issn": ["0304-4076"], "tier": "B", "w": 1},
+
+    {"name": "Journal of Economic Behavior & Organization", "issn": ["0167-2681"], "tier": "C", "w": 2},
+    {"name": "Journal of Public Economics", "issn": ["0047-2727"], "tier": "C", "w": 1},
+    {"name": "Journal of Development Economics", "issn": ["0304-3878"], "tier": "C", "w": 1},
+    {"name": "Journal of Population Economics", "issn": ["0933-1433"], "tier": "C", "w": 1},
+    {"name": "Industrial Relations", "issn": ["0019-8676"], "tier": "C", "w": 2},
+    {"name": "British Journal of Industrial Relations", "issn": ["0007-1080"], "tier": "C", "w": 2},
+    {"name": "Journal of Labor Research", "issn": ["0195-3613"], "tier": "C", "w": 1},
+    {"name": "Journal of Economics & Management Strategy", "issn": ["1058-6407"], "tier": "C", "w": 2},
+    {"name": "Journal of Industrial Economics", "issn": ["0022-1821"], "tier": "C", "w": 1},
+    {"name": "Journal of Law and Economics", "issn": ["0022-2186"], "tier": "C", "w": 1},
+
+    {"name": "Personnel Psychology", "issn": ["0031-5826"], "tier": "C", "w": 2, "field": "HRM"},
+    {"name": "Journal of Applied Psychology", "issn": ["0021-9010"], "tier": "C", "w": 2, "field": "HRM"},
+    {"name": "Academy of Management Journal", "issn": ["0001-4273"], "tier": "C", "w": 2, "field": "HRM"},
+    {"name": "Administrative Science Quarterly", "issn": ["0001-8392"], "tier": "C", "w": 2, "field": "HRM"},
+    {"name": "Organization Science", "issn": ["1047-7039"], "tier": "C", "w": 2, "field": "HRM"},
+    {"name": "Strategic Management Journal", "issn": ["0143-2095"], "tier": "C", "w": 2, "field": "HRM"},
+    {"name": "Human Resource Management", "issn": ["0090-4848"], "tier": "C", "w": 2, "field": "HRM"},
+    {"name": "Journal of Management", "issn": ["0149-2063"], "tier": "C", "w": 1, "field": "HRM"},
+    {"name": "Human Resource Management Review", "issn": ["1053-4822"], "tier": "C", "w": 1, "field": "HRM"},
+    {"name": "International Journal of Human Resource Management", "issn": ["0958-5192"], "tier": "C", "w": 1, "field": "HRM"},
+    {"name": "Journal of Organizational Behavior", "issn": ["0894-3796"], "tier": "C", "w": 1, "field": "HRM"},
+    {"name": "Journal of Operations Management", "issn": ["0272-6963"], "tier": "C", "w": 1, "field": "insider"},
+    {"name": "Manufacturing & Service Operations Management", "issn": ["1523-4614"], "tier": "C", "w": 1, "field": "insider"}
+  ],
+  "preprint_lanes": [
+    {"name": "NBER Working Paper", "prefix": "10.3386", "w": 1, "note": "査読前のワーキングペーパー。動画内で必ず『査読前』と明示する"}
+  ],
+  "keywords": {
+    "3": ["wage", "pay ", "salary", "compensation", "incentive", "bonus", "performance pay", "piece rate", "personnel", "human resource", "insider", "monopsony", "employer", "hiring", "turnover", "promotion", "tournament", "manager", "supervisor", "boss"],
+    "2": ["worker", "employee", "labor", "labour", "employment", "job ", "firm", "recruit", "retention", "quit", "training", "union", "collective bargaining", "minimum wage", "gender gap", "discrimination", "remote work", "working from home", "flexible", "overtime", "productivity", "performance evaluation", "peer", "team", "layoff", "pay transparency", "noncompete", "non-compete", "occupation", "career", "skills"],
+    "1": ["workplace", "benefit", "pension", "unemployment", "organization", "leadership", "culture", "mentor", "motivation", "effort", "automation", "artificial intelligence", "generative ai", "hours", "wellbeing", "well-being"]
+  },
+  "exclude_title": ["front matter", "back matter", "editorial", "erratum", "correction", "corrigendum", "issue information", "reviewer", "acknowledg", "table of contents", "masthead", "retraction", "announcement", "index"]
+}

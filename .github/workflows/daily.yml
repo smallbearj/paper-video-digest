@@ -1,0 +1,83 @@
+name: daily-video
+# 毎朝の論文解説動画。PCの状態に関係なくGitHubのサーバーで動く。
+# GitHubの定期実行は遅れたり抜けたりするため、朝に3回起動をかける。
+# その日の分を送信済みなら daily.py がすぐ終了するので、二重には送られない。
+on:
+  schedule:
+    - cron: "7 19 * * *"    # 04:07 JST
+    - cron: "23 21 * * *"   # 06:23 JST（1回目が抜けた・失敗したときの予備）
+    - cron: "41 23 * * *"   # 08:41 JST（予備）
+  workflow_dispatch: {}     # 手動・外部サービスからの起動用
+
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      TZ: Asia/Tokyo
+      PYTHONIOENCODING: utf-8
+      VOICEVOX_URL: http://127.0.0.1:50021
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 送信済みか確認
+        id: done
+        run: |
+          d=$(date +%F)
+          if [ -f "runs/$d/.mailed" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "今日($d)は送信済み"; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.done.outputs.skip != '1'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 準備（ffmpeg・Python・Claude Code）
+        if: steps.done.outputs.skip != '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libgl1 libegl1 libfontconfig1 > /dev/null
+          pip install -q -r requirements.txt
+          npm install -g @anthropic-ai/claude-code > /dev/null
+          claude --version
+
+      - name: メール設定
+        if: steps.done.outputs.skip != '1'
+        env:
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          python - <<'PY'
+          import json, os
+          json.dump({"user": os.environ["MAIL_USER"], "app_password": os.environ["MAIL_APP_PASSWORD"], "to": os.environ["MAIL_TO"]},
+                    open("config/mail.json", "w", encoding="utf-8"))
+          PY
+
+      - name: 動画を作って送る
+        if: steps.done.outputs.skip != '1'
+        run: python pipeline/daily.py
+
+      - name: 記録を保存（履歴・台本・送信済みの印）
+        if: always() && steps.done.outputs.skip != '1'
+        run: |
+          rm -f config/mail.json state/lock
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state runs docs research/daily
+          git diff --cached --quiet && exit 0
+          git commit -q -m "daily: $(date +%F) の記録"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

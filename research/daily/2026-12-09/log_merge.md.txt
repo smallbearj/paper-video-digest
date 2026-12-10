@@ -1,0 +1,3 @@
+`knowledge.md` を更新しました。
+
+--- stderr ---

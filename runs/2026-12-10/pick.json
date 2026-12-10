@@ -1,0 +1,27 @@
+{
+ "doi": "10.1093/restud/rdag096",
+ "title": "Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality",
+ "authors": "Maddalena Ronchi, Nina Smith",
+ "journal": "Review of Economic Studies",
+ "year": 2026,
+ "lane": "journal",
+ "field": "personnel",
+ "topic_tags": ["採用", "管理職の意思決定", "ジェンダー格差", "上司の態度", "自然実験", "昇進"],
+ "why_selected": "人事経済学の中心にある「上司が採用・昇進を決める」場面で、上司の性別観が女性の処遇を因果的に動かすことを、男性管理職に第一子として娘が生まれるか息子が生まれるかという偶然を使って示した、トップ5誌の論文だ。結果は意外性が強い。第一子が娘だった場合、職場の女性の相対所得は4.4%、雇用は2.9%上がる。これは採用で同等の学歴・労働時間・賃金の男性を女性に置き換えることで起きており、企業業績は落ちていない。つまり偏りは「能力差」でも「コスト」でもなく、限界的な選択で生じていたと言える。日本では女性管理職比率の低さ(雇用均等基本調査など)や採用の性別偏りとつなげやすく、「なぜ会社の採用は上司が誰かで変わるのか」という働く人の疑問に直結する。前回の軍の報酬設計(リテンション・ボーナス)とは、テーマも手法も重ならない。",
+ "scores": [
+  {"doi": "10.1093/restud/rdag096", "title": "Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality", "total": 27, "note": "適合5/新しさ3(2021年のJMPを今回掲載)/識別5(第一子の性別という偶然を、同じ上司と事業所の組の中で比べる。単独管理職の事業所に限定)/意外性5(業績低下なし、効果は誕生直後から出る、自分の娘のためという利己的動機を否定)/見せやすさ5(娘か息子かの二択、採用の置き換え、イベントスタディ図)/非重複4。日本の女性管理職統計と接続しやすい。受理稿の全文PDFを確認済み"},
+  {"doi": "10.1287/orsc.2024.19538", "title": "Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?", "total": 22, "note": "適合4/新しさ4/識別2(相関が中心)/意外性4(労働者が強いと採用を歪めるという通説を否定)/見せやすさ4/非重複4。日本の内部昇進と対比できるが、従業員の取締役会参加は日本に無い制度。IZA DP17304として入手可能"},
+  {"doi": "10.1002/hrm.70110", "title": "Who Will be Assigned Unreasonable Tasks by Supervisors: A Conjoint Survey Experiment", "total": 22, "note": "適合3/新しさ4/識別3(無作為化コンジョイントだが仮想の人物評価)/意外性4(押し付けられるのは成績が良く、人を助け、上司と親しい人)/見せやすさ5(『なぜ仕事ができる人に仕事が集まるのか』)/非重複5。外部妥当性が弱く、全文が入手できるか未確認"},
+  {"doi": "10.1093/qje/qjag059", "title": "Earnings Instability", "total": 21, "note": "適合3/新しさ5/識別3(主に記述)/意外性4(月ごとの給与の揺れの多くは企業側の労働時間調整による)/見せやすさ4/非重複5。日本の月給制の正社員とは合いにくく、シフト制のパートなら接続できる"},
+  {"doi": "10.1002/smj.70133", "title": "Pay-for-prominence: The (un)intended consequences of monetary incentives on employees' networks and attrition", "total": 21, "note": "適合4/新しさ4/識別3(1社内の準実験)/意外性4(人脈づくりに報酬を払うと、つながりの中心になった人ほど辞める)/見せやすさ4/非重複2(前回と同じ報酬と離職のテーマが続く)"},
+  {"doi": "10.1111/irel.70050", "title": "How Peer Working Hours Shape Individual Preferences: Experimental Evidence From Germany", "total": 21, "note": "適合3/新しさ4/識別4(同僚の労働時間の情報を無作為に提示)/意外性4(同僚の時間に影響されるのに、本人は個人的な理由を挙げる)/見せやすさ4(付き合い残業)/非重複5。結果は表明選好にとどまり、掲載誌の格もやや低い"},
+  {"doi": "10.1093/jeea/jvag070", "title": "The Scope of Statistical Discrimination: An Experimental Study on Gender Barriers in Tech", "total": 21, "note": "適合3/新しさ3/識別4(実際のスキルを測ったうえで、評価者に渡す情報を無作為化)/意外性4(追加の情報で、思い込みによる男女のスキル差が消える)/見せやすさ4/非重複4。今回の本命と同じジェンダーのテーマなので、補助の証拠として使える"},
+  {"doi": "10.1257/jep.20261508", "title": "The Role of Organization in Firm-Sponsored Training", "total": 20, "note": "適合4/新しさ4/識別2(展望論文に記述データを添えた形)/意外性3/見せやすさ4/非重複5。日本の能力開発基本調査と接続しやすいが、決定的な証拠にはならない"},
+  {"doi": "10.1287/orsc.2024.19962", "title": "How Experiential Variety Fuels Coactive Vicarious Learning: An RCT with Across-Unit Practice Exchanges Among Kitchen Planning Employees", "total": 20, "note": "適合4(企業内のRCT)/新しさ4/識別5/意外性3/見せやすさ3/非重複5。日常の疑問には言い換えにくい"},
+  {"doi": "10.1093/restud/rdag134", "title": "Job Levels and Wages", "total": 19, "note": "適合4(職務等級)/新しさ4/識別2(理論と構造推定)/意外性3/見せやすさ3/非重複5。日本の等級制度と対比できるが、技術的で動画にしにくい"},
+  {"doi": "10.1093/qje/qjag054", "title": "Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data", "total": 18, "note": "適合2/新しさ4/識別3(AKMで分解)/意外性3/見せやすさ3/非重複3(賃金のテーマが続く)。日本の企業別組合とは制度差が大きい"},
+  {"doi": "10.1177/00018392261493033", "title": "Looking the Part? How Candidates' Race and Attire Shape Employers' Hiring Decisions in a Low-Wage Labor Market", "total": 18, "note": "適合3/新しさ4/識別3/意外性3/見せやすさ4/非重複4。人種が軸なので、日本の統計とは接続しにくい"}
+ ],
+ "access": {"level": "全文", "urls": ["https://www.restud.com/daddys-girl-daughters-managerial-decisions-and-gender-inequality/", "https://www.restud.com/wp-content/uploads/2026/08/MS34861manuscript.pdf", "https://doi.org/10.1093/restud/rdag096", "https://conference.nber.org/conf_papers/f179977/f179977.pdf", "https://bss.au.dk/en/aarhus-bss-nyheder/show/artikel/daddys-girl-how-firstborn-daughters-nudge-male-bosses-towards-fairer-hiring"]},
+ "video_angle": "「なぜ会社の採用は、同じ条件の候補者でも上司が誰かで女性か男性かが変わるのか」と問う。上司に第一子として娘が生まれただけで、同じ職場の女性の採用と所得が上がり、しかも業績は落ちない。つまり女性が採られなかったのは能力やコストのせいではなく、上司の『限界での偏り』だったという反転が核になる。"
+}

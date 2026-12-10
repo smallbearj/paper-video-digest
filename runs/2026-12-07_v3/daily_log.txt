@@ -1,0 +1,13 @@
+[00:31:51] === script ===
+[00:31:51] claude実行: script.md (effort=high)
+[00:52:49] === review ===
+[00:52:49] claude実行: review.md (effort=max)
+[01:32:08] === check ===
+[01:32:08] 検証NG: 『つまり』による数字の言い換えが少ない(1回)。数字ごとに自然頻度(10人に1人など)へ言い換える
+[01:32:08] claude実行: review.md (effort=medium)
+[01:33:25] 検証OK・描画OK
+[01:33:25] === build ===
+[02:02:15] 動画: {'minutes': 13.52, 'lines': 130, 'mora_per_sec': 8.1, 'mb': 86.4, 'seconds': 1729}
+[02:02:15] === mail ===
+[02:02:15] --no-mail: 送信せず
+[02:02:15] 完了

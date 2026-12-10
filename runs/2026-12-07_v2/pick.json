@@ -1,0 +1,34 @@
+{
+ "doi": "10.1287/mnsc.2025.03138",
+ "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+ "authors": "Christina Patterson, Jonathan B. Petkun, William Skimmyhorn",
+ "journal": "Management Science",
+ "year": 2026,
+ "lane": "journal",
+ "field": "personnel",
+ "topic_tags": ["報酬設計", "リテンション・ボーナス", "早期退職", "離職", "労働者のソーティング", "公共部門"],
+ "why_selected": "ボーナスや早期退職金は人数の調整には効くが「誰が残るか」をどう変えるのか、という人事経済学の中心的な問いを、米陸軍の大規模な内部人事データで検証している。職種×階級×勤続年数などで機械的に決まる提示の変動を使うため、院生向けに識別の強みと弱みの両方を議論できる。能力の低い層ほど金銭に反応するという結果は直感に反し、同じ性質がボーナスでは組織の質を下げ、早期退職では上げるという対比が図にしやすい。2025年6月版ワーキングペーパーの全文が入手でき、過去に取り上げた論文はまだ無い。",
+ "scores": [
+  {"doi": "10.1287/mnsc.2025.03138", "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military", "total": 27, "note": "①5 報酬設計・離職・選抜の中心テーマ ②3 掲載は新しいが草稿は2020-21年からあり、早期退職データは1990年代 ③4 固定効果付きの一般化DID。ランダム化ではない ④5 高能力層ほど反応しない ⑤5 能力十分位別の効果やイベントスタディの図がある ⑥5 非重複。【台本での注意(2025年6月版WPの本文・脚注より)】(a)ボーナス効果は主に「提示の有無」で生じ、金額を増やしても効果が増える証拠はない(脚注8) (b)提示額が正の標本に限ると能力差は大きく縮み、昇進速度指標では符号が逆転(脚注9) (c)平均的な効果の大きさは固定効果の入れ方に敏感(表2の列4・8)。能力との交差項は負のまま (d)流動性・割引率・軍務への選好というメカニズムは相関的証拠にとどまる"},
+  {"doi": "10.1093/restud/rdag096", "title": "Daddy’s Girl: Daughters, Managerial Decisions, and Gender Inequality", "total": 25, "note": "①4 管理職と採用の男女差 ②3 WPは数年前から ③5 第一子が娘か息子かという偶然の変動で非常に明快 ④3 娘の影響は先行研究があり方向の意外性は中程度 ⑤5 ⑥5。次点。受理原稿も公開されている"},
+  {"doi": "10.1002/smj.70133", "title": "Pay-for-prominence: The (un)intended consequences of monetary incentives on employees' networks and attrition", "total": 24, "note": "①5 社内ネットワークへのインセンティブ ②4 ③2 準実験だが、離職の比較は「目立つようになった人」という事後の分類を含み因果解釈が弱い ④4 ⑤4 ⑥5。掲載版の全文は未確認"},
+  {"doi": "10.1257/aer.20240766", "title": "Union Bargaining Power and the Amenity-Wage Trade-Off", "total": 24, "note": "①4 労組と報酬パッケージ ②3 ③5 裁判所判断を使うDID ④4 報酬増の45%が非賃金 ⑤3 制度の説明が要る ⑥5"},
+  {"doi": "10.1093/qje/qjag054", "title": "Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data", "total": 24, "note": "①4 ②4 ③3 AKM分解で仮定への依存が大きい ④4 組合賃金差の4割は生産性差 ⑤4 ⑥5"},
+  {"doi": "10.1093/qje/qjag059", "title": "Earnings Instability", "total": 23, "note": "①3 労働時間の変動と離職 ②3 ③3 記述的分析が中心 ④4 ⑤5 月次給与の変動は見せやすい ⑥5"},
+  {"doi": "10.1093/jeea/jvag070", "title": "The Scope of Statistical Discrimination: An Experimental Study on Gender Barriers in Tech", "total": 23, "note": "①3 採用差別 ②3 ③4 情報提供の無作為化 ④4 追加情報で認識差が消える ⑤4 ⑥5"},
+  {"doi": "10.1287/orsc.2024.19538", "title": "Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?", "total": 22, "note": "①5 内部労働市場と昇進 ②4 ③2 労働者代表の有無との相関 ④3 ⑤3 ⑥5"},
+  {"doi": "10.1287/mnsc.2024.07082", "title": "Contest or Contract: Assessing the Effectiveness of Contests in Online Labor Markets", "total": 22, "note": "①4 トーナメント型報酬 ②3 ③2 観察データでの方式比較 ④4 模倣が品質を下げる ⑤4 ⑥5"},
+  {"doi": "10.1093/ej/ueag138", "title": "Union Membership and Native-Immigrant Labour Market Gaps", "total": 22, "note": "①3 ②3 ③4 組合費控除の拡大を使う準実験 ④4 ⑤3 ⑥5"},
+  {"doi": "10.3386/w35950", "title": "Training Your Replacement: Worker Incentives and the Pace of Automation", "total": 22, "note": "①4 インセンティブ設計とAI ②5 ③1 純理論なので減点 ④4 ⑤3 ⑥5。抄録のみ確認"},
+  {"doi": "10.1287/mnsc.2024.04384", "title": "Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform", "total": 22, "note": "①3 評価制度と差別 ②4 ③3 構造的なセグメント推定に依存 ④3 ⑤4 ⑥5"},
+  {"doi": "10.1257/aeri.20250406", "title": "Bonus Question: How Does Flexible Incentive Pay Affect Unemployment Dynamics?", "total": 20, "note": "①4 ②3 ③2 理論・マクロ中心で減点 ④4 ⑤2 ⑥5"}
+ ],
+ "access": {
+  "level": "WP版全文",
+  "urls": [
+   "https://jbpetkun.github.io/pages/working_papers/MilitarySelection_June2025.pdf",
+   "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.03138"
+  ]
+ },
+ "video_angle": "「軍より民間のほうが能力が高く評価されるのだから、ボーナスで引き止められるのは優秀な人のはず」という予想を立てさせてから、実際には能力上位層はほとんど反応せず、下位層ほど残るという結果で崩す。続いて、同じ「下位層ほど現金に反応する」性質が早期退職金では逆に残る人の平均能力を上げることを示し、全員一律の金銭インセンティブが人数だけでなく組織の中身を変えることを考える。"
+}

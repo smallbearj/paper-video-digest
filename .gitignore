@@ -1,0 +1,30 @@
+# 秘密情報（クラウドでは GitHub Secrets から作る）
+config/mail.json
+.env
+
+# 実行中の目印・一時ファイル
+state/lock
+outbox/
+__pycache__/
+*.pyc
+
+# 大きい調査データ（手元のみ）
+research/*
+!research/daily/
+
+# 日ごとの成果物：動画・音声・画像は保存しない（メールで届く）。台本・記録・送信済みの印だけ残す
+runs/**/*.mp4
+runs/**/*.wav
+runs/**/*.png
+runs/**/*.jpg
+runs/**/*.out
+runs/**/*.log
+runs/**/build2/
+runs/**/preview/
+runs/_sample/
+runs/_test/
+runs/paperkit_v1_backup.py
+
+# 調査レポート（手元のみ）
+research_notes/
+reports/

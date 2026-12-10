@@ -1,0 +1,8 @@
+numpy==2.4.4
+skia-python==144.1
+matplotlib==3.10.9
+pillow==12.2.0
+requests==2.33.1
+scipy==1.17.1
+soundfile==0.14.0
+budoux==0.10.5
