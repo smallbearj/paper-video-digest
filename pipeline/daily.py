@@ -16,6 +16,7 @@ import validate, mailer
 
 CLAUDE = shutil.which("claude.cmd") or shutil.which("claude") or r"C:\Users\Tac\AppData\Roaming\npm\claude.cmd"
 TOOLS = "WebSearch WebFetch Read Write Edit"
+LOCAL_TOOLS = "Read Write Edit"   # 手元の資料だけで済む査読・修正用(ウェブ検索なし)
 STEPS = ["fetch", "pick", "research", "script", "review", "check", "build", "mail"]
 
 
@@ -27,11 +28,23 @@ class Log:
         with open(self.p, "a", encoding="utf-8") as f: f.write(line + "\n")
 
 
+class LimitHit(RuntimeError):
+    """利用上限(5時間枠など)に当たった。すぐ再試行しても失敗するだけなので、retry は繰り返さない。"""
+
+
+def _usage_line(prompt_file, j):
+    """--output-format json の結果から使用量を1行にまとめる"""
+    u = j.get("usage") or {}
+    return (f"使用量 {prompt_file}: ターン={j.get('num_turns')} 入力={u.get('input_tokens', 0)} 出力={u.get('output_tokens', 0)} "
+            f"キャッシュ読込={u.get('cache_read_input_tokens', 0)} キャッシュ作成={u.get('cache_creation_input_tokens', 0)} "
+            f"時間={round((j.get('duration_ms') or 0) / 60000, 1)}分 API換算=${j.get('total_cost_usd')}")
+
+
 def claude(prompt_file, run, log, extra="", timeout=2400, effort="high", tools=TOOLS):
     """headless Claude Code を1回実行。作業ディレクトリ=run。"""
     prompt = (ROOT / "prompts" / prompt_file).read_text(encoding="utf-8") + "\n\n" + extra
     cmd = [CLAUDE, "-p", "--effort", effort, "--allowedTools", tools, "--permission-mode", "acceptEdits",
-           "--no-session-persistence"]
+           "--no-session-persistence", "--output-format", "json"]
     log(f"claude実行: {prompt_file} (effort={effort})")
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
                           encoding="utf-8", errors="replace", cwd=str(run))
@@ -44,9 +57,27 @@ def claude(prompt_file, run, log, extra="", timeout=2400, effort="high", tools=T
         raise RuntimeError(f"claudeが時間切れ({timeout}秒): {prompt_file}")
     r = subprocess.CompletedProcess(cmd, pr.returncode, out, err)
     (run / f"log_{prompt_file}.txt").write_text((r.stdout or "") + "\n--- stderr ---\n" + (r.stderr or ""), encoding="utf-8")
+    text = r.stdout or ""
+    try:   # 使用量の記録(JSONで返らなかったときは素の出力のまま扱う)
+        j = json.loads(text)
+        text = str(j.get("result") or "")
+        log(_usage_line(prompt_file, j))
+        with open(run / "usage.jsonl", "a", encoding="utf-8") as f:
+            f.write(json.dumps(dict(step=prompt_file, effort=effort, time=datetime.datetime.now().isoformat(timespec="seconds"),
+                                    num_turns=j.get("num_turns"), duration_ms=j.get("duration_ms"), usage=j.get("usage"),
+                                    model_usage=j.get("modelUsage"), cost_usd=j.get("total_cost_usd"), is_error=j.get("is_error")),
+                               ensure_ascii=False) + "\n")
+        if j.get("is_error") and r.returncode == 0:
+            r = subprocess.CompletedProcess(cmd, 1, out, err)
+    except Exception:
+        pass
     if r.returncode != 0:
-        raise RuntimeError(f"claude失敗 rc={r.returncode}: {(r.stderr or r.stdout or '')[-500:]}")
-    return r.stdout
+        msg = (r.stderr or "").strip() + " " + text
+        msg = msg.strip()[-500:]
+        if "hit your" in msg and "limit" in msg:
+            raise LimitHit(f"claude失敗 rc={r.returncode}: {msg}")
+        raise RuntimeError(f"claude失敗 rc={r.returncode}: {msg}")
+    return text
 
 
 def need(run, name):
@@ -64,6 +95,9 @@ def retry(fn, n, log, what):
         except Exception as e:
             last = e
             log(f"{what} 失敗({k+1}/{n}): {str(e)[:400]}")
+            if isinstance(e, LimitHit):
+                log("利用上限のため再試行しません")
+                break
             time.sleep(20)
     raise last
 
@@ -175,7 +209,7 @@ def main():
             elif step == "review":
                 if not (run / "review.md").exists():
                     try:
-                        claude("review.md", run, log, timeout=3000, effort="max")
+                        claude("review.md", run, log, timeout=3000, effort="max", tools=LOCAL_TOOLS)
                     except Exception as e:
                         log("査読スキップ(失敗):", str(e)[:200])
             elif step == "check":
@@ -193,7 +227,7 @@ def main():
                     if k == 3:
                         raise RuntimeError("台本の検証が通りません:\n" + "\n".join(errs))
                     claude("review.md", run, log, "\n# 追加の修正依頼\n`video.json` に次の機械検証エラーがあります。これだけを直してください(ファイルを直接Editし、他は変えない)。review.md は書かなくてよい。\n"
-                           + "\n".join("- " + e for e in errs), timeout=1800, effort="medium")
+                           + "\n".join("- " + e for e in errs), timeout=1800, effort="medium", tools=LOCAL_TOOLS)
             elif step == "build":
                 if not (run / "video_mail.mp4").exists():
                     retry(lambda k: subprocess.run([sys.executable, str(HERE / "build_video2.py"), str(run / "video.json"), str(run)],
