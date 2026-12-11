@@ -1,0 +1,1 @@
+[visual] 図解・モーションの見せ方。数字・比較・因果・時間をどんな図とアニメで見せると一目で分かるか。日本の解説チャンネル・海外のデータ可視化動画(Kurzgesagt, Vox, 3Blue1Brown, Our World in Data 等)の具体例
