@@ -1,0 +1,23 @@
+{
+ "doi": "10.1093/restud/rdag134",
+ "title": "Job Levels and Wages",
+ "authors": "Christian Bayer, Moritz Kuhn",
+ "journal": "Review of Economic Studies",
+ "year": 2026,
+ "lane": "journal",
+ "field": "insider",
+ "topic_tags": ["職務等級", "賃金構造", "企業内キャリア", "ジェンダー賃金格差", "年功・勤続", "雇用主のジョブ設計"],
+ "why_selected": "同じ学歴・同じ職種でも賃金が大きく分かれるのは、企業が「職位レベル（仕事の複雑さ・裁量・責任）」を設計し、人を割り当てるからだ、という企業内部の賃金構造を労使マッチデータで示す、インサイダー計量・人事経済学の中核論文。「なぜ会社は、学歴や勤続年数ではなく“どのレベルの仕事を任せるか”で給料を決めるのか」「なぜ30歳前後で女性の昇進が止まるのか」という働く人の痛みの疑問に言い換えやすい。日本の職能給／職務給・ジョブ型議論や賃金構造基本統計調査と直接つなげて語れ、「学歴・勤続が賃金を決める」という素朴な説明を崩せる。直近の報酬ボーナス論文(12/7)・娘と管理職の論文(12/10)とは主題（賃金構造・職務設計）が重ならない。ドイツ賃金構造調査(SES)のWP版（IZA DP16177、2025年版RF Berlin DP）が入手可能で、掲載誌のadvance article(RES rdag134)も確認した。",
+ "scores": [
+  {"doi":"10.1093/restud/rdag134","title":"Job Levels and Wages","total":26,"note":"テーマ適合5/新しさ5/識別・設計4(記述的分解+理論)/意外性4/見せやすさ4(階段・ラダー図)/非重複4。日本の職能・職務等級と接続。WP版全文あり"},
+  {"doi":"10.1093/qje/qjag054","title":"Why Do Union Jobs Pay More?","total":22,"note":"AKM分解で明快だが労働経済学寄りで日本は組合組織率が低く接続が弱い"},
+  {"doi":"10.1002/smj.70133","title":"Pay-for-prominence","total":21,"note":"社内ネットワーク報酬の準実験で面白いが、全文入手が不確実・格はやや低い"},
+  {"doi":"10.3982/ecta22079","title":"Informal Redistribution Through Work","total":20,"note":"ゼロ価値の仕事に払う意外性は高いがウガンダで日本との接続が弱い"},
+  {"doi":"10.1257/aeri.20250406","title":"Bonus Question: Flexible Incentive Pay and Unemployment","total":17,"note":"理論中心でマクロ寄り、動画で見せにくい"},
+  {"doi":"10.1257/aer.20240766","title":"Union Bargaining Power and the Amenity-Wage Trade-Off","total":19,"note":"DiDは明快だがブラジルの労使協約で日本と遠い"},
+  {"doi":"10.1093/restud/rdag137","title":"Committing to Grow: Employment Targets","total":16,"note":"政策・マクロ寄りで人事経済学から遠い"},
+  {"doi":"10.1287/orsc.2024.19538","title":"Democratic Organizing and Managerial Talent Markets","total":18,"note":"内部昇進 vs 外部採用で適合するが相関的で識別が弱く、12/10の昇進テーマと近い"}
+ ],
+ "access": {"level": "WP版全文", "urls": ["https://doi.org/10.1093/restud/rdag134", "https://academic.oup.com/restud/advance-article/doi/10.1093/restud/rdag134/9200984", "https://docs.iza.org/dp16177.pdf", "https://www.rfberlin.com/wp-content/uploads/2025/10/25087.pdf", "https://www.wiwi.uni-bonn.de/bayer/pdfs/Job_levels_and_Wages-7.pdf"]},
+ "video_angle": "同じ学歴・同じ会社の二人の給料差は、年齢や勤続ではなく「どの職位レベルの仕事を任されているか」でほぼ決まる。ではなぜ会社は人ではなく仕事のレベルに賃金を貼り付けるのか、そして30歳前後でその階段から降ろされやすいのは誰なのかを、日本の職能・職務等級と比べて追う。"
+}
