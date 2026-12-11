@@ -1,8 +1,8 @@
 name: daily-learn
-# 毎日の継続調査（解説動画の作り方のノウハウを docs/knowledge.md に蓄積）。動画の前に走らせる。
+# 週1回の継続調査（解説動画の作り方のノウハウを docs/knowledge.md に蓄積）。動画の前に走らせる。
 on:
   schedule:
-    - cron: "13 17 * * *"   # 02:13 JST
+    - cron: "13 17 * * 5"   # 毎週土曜 02:13 JST(トークン節約のため週1回。テーマは日付で順番に変わる)
   workflow_dispatch: {}
 
 concurrency:
