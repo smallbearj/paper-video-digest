@@ -7,32 +7,40 @@
 [23:52:45] 選定: Review of Economic Studies | Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality
 [23:52:45] === research ===
 [23:52:45] claude実行: research.md (effort=max)
-[10:32:07] === fetch ===
-[10:32:07] 候補 92 件
-[10:32:07] === pick ===
-[10:32:07] 選定: Review of Economic Studies | Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality
-[10:32:07] === research ===
-[10:32:07] claude実行: research.md (effort=max)
-[10:32:08] 調査 失敗(1/2): claude失敗 rc=1: Not logged in · Please run /login
+[00:24:43] === script ===
+[00:24:43] claude実行: script.md (effort=high)
+[00:24:55] 台本 失敗(1/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 4:40am (Asia/Tokyo)
 
-[10:32:28] claude実行: research.md (effort=max)
-[10:32:28] 調査 失敗(2/2): claude失敗 rc=1: Not logged in · Please run /login
+[00:25:15] claude実行: script.md (effort=high)
+[00:25:19] 台本 失敗(2/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 4:40am (Asia/Tokyo)
 
-[10:32:48] 失敗 step=research: claude失敗 rc=1: Not logged in · Please run /login
+[00:25:39] 失敗 step=script: claude失敗 rc=1: You've hit your 5-hour limit · resets 4:40am (Asia/Tokyo)
 
-[10:32:48] Traceback (most recent call last):
-  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 167, in main
-    retry(lambda k: (claude("research.md", run, log, timeout=4200, effort="max"), need(run, "dossier.md")), 2, log, "調査")
-  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 68, in retry
+[00:25:39] Traceback (most recent call last):
+  File "C:\Users\Tac\Desktop\論文解説動画\pipeline\daily.py", line 174, in main
+    retry(do, 2, log, "台本")
+  File "C:\Users\Tac\Desktop\論文解説動画\pipeline\daily.py", line 68, in retry
     raise last
-  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 63, in retry
+  File "C:\Users\Tac\Desktop\論文解説動画\pipeline\daily.py", line 63, in retry
     return fn(k)
            ^^^^^
-  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 167, in <lambda>
-    retry(lambda k: (claude("research.md", run, log, timeout=4200, effort="max"), need(run, "dossier.md")), 2, log, "調査")
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 48, in claude
+  File "C:\Users\Tac\Desktop\論文解説動画\pipeline\daily.py", line 171, in do
+    claude("script.md", run, log, timeout=3000, effort="high")
+  File "C:\Users\Tac\Desktop\論文解説動画\pipeline\daily.py", line 48, in claude
     raise RuntimeError(f"claude失敗 rc={r.returncode}: {(r.stderr or r.stdout or '')[-500:]}")
-RuntimeError: claude失敗 rc=1: Not logged in · Please run /login
+RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 4:40am (Asia/Tokyo)
 
 
+[10:30:43] === script ===
+[10:30:43] claude実行: script.md (effort=high)
+[10:41:14] === review ===
+[10:41:14] claude実行: review.md (effort=max)
+[10:56:03] === check ===
+[10:56:03] 検証NG: scene 25(lines): 章タイトル 'cap' がない / 『つまり』による数字の言い換えが少ない(2回)。数字ごとに自然頻度(10人に1人など)へ言い換える
+[10:56:03] claude実行: review.md (effort=medium)
+[10:57:10] 検証OK・描画OK
+[10:57:10] === build ===
+[11:09:30] 動画: {'minutes': 12.65, 'lines': 129, 'mora_per_sec': 7.96, 'mb': 89.4, 'seconds': 738}
+[11:09:30] === mail ===
+[11:10:46] メール送信完了
+[11:10:46] 完了
