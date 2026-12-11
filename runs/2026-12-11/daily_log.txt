@@ -28,3 +28,21 @@
 RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 2pm (Asia/Tokyo)
 
 
+[14:02:25] === fetch ===
+[14:02:25] 候補 92 件
+[14:02:25] === pick ===
+[14:02:25] 選定: Review of Economic Studies | Job Levels and Wages
+[14:02:25] === research ===
+[14:02:25] === script ===
+[14:02:25] claude実行: script.md (effort=high)
+[14:26:50] === review ===
+[14:26:50] claude実行: review.md (effort=max)
+[14:45:38] === check ===
+[14:45:38] 検証NG: 場面描写(kind=scene)を最低2つ入れる(冒頭と、冒頭への回収) / 『つまり』による数字の言い換えが少ない(2回)。数字ごとに自然頻度(10人に1人など)へ言い換える
+[14:45:38] claude実行: review.md (effort=medium)
+[14:46:28] 検証OK・描画OK
+[14:46:28] === build ===
+[14:55:55] 動画: {'minutes': 13.1, 'lines': 138, 'mora_per_sec': 7.95, 'mb': 96.5, 'seconds': 567}
+[14:55:55] === mail ===
+[14:56:08] メール送信完了
+[14:56:08] 完了
