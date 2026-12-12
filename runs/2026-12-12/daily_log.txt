@@ -24,3 +24,26 @@
 RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 10:40pm (Asia/Tokyo)
 
 
+[20:18:40] === fetch ===
+[20:18:40] 候補 92 件
+[20:18:40] === pick ===
+[20:18:40] 選定: Organization Science | Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?
+[20:18:40] === research ===
+[20:18:40] === script ===
+[20:18:40] === review ===
+[20:18:40] claude実行: review.md (effort=max)
+[20:18:41] 査読スキップ(失敗): claude失敗 rc=1: You've hit your 5-hour limit · resets 10:40pm (Asia/Tokyo)
+
+[20:18:41] === check ===
+[20:18:41] 検証NG: 論文紹介パートに「掲載」を含む台詞がない: 掲載誌(どの雑誌か)を言う / 『つまり』による数字の言い換えが少ない(4回)。数字ごとに自然頻度(10人に1人など)へ言い換える
+[20:18:41] claude実行: review.md (effort=medium)
+[20:18:41] 失敗 step=check: claude失敗 rc=1: You've hit your 5-hour limit · resets 10:40pm (Asia/Tokyo)
+
+[20:18:41] Traceback (most recent call last):
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 195, in main
+    claude("review.md", run, log, "\n# 追加の修正依頼\n`video.json` に次の機械検証エラーがあります。これだけを直してください(ファイルを直接Editし、他は変えない)。review.md は書かなくてよい。\n"
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 48, in claude
+    raise RuntimeError(f"claude失敗 rc={r.returncode}: {(r.stderr or r.stdout or '')[-500:]}")
+RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 10:40pm (Asia/Tokyo)
+
+
