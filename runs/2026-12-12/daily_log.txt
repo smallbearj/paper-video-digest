@@ -70,3 +70,20 @@ RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 10:40pm 
 RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 10:40pm (Asia/Tokyo)
 
 
+[02:25:47] === fetch ===
+[02:25:47] 候補 92 件
+[02:25:47] === pick ===
+[02:25:47] 選定: Organization Science | Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?
+[02:25:47] === research ===
+[02:25:47] === script ===
+[02:25:47] === review ===
+[02:25:47] claude実行: review.md (effort=max)
+[02:40:25] === check ===
+[02:40:25] 検証NG: 『つまり』による数字の言い換えが少ない(4回)。数字ごとに自然頻度(10人に1人など)へ言い換える
+[02:40:25] claude実行: review.md (effort=medium)
+[02:41:02] 検証OK・描画OK
+[02:41:02] === build ===
+[02:47:21] 動画: {'minutes': 13.8, 'lines': 139, 'mora_per_sec': 7.74, 'mb': 98.7, 'seconds': 379}
+[02:47:21] === mail ===
+[02:47:26] メール送信完了
+[02:47:26] 完了

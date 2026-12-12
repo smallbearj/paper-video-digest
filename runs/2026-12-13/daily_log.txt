@@ -1,0 +1,30 @@
+[02:47:26] === fetch ===
+[02:48:00] 候補 92 件
+[02:48:00] === pick ===
+[02:48:00] claude実行: pick.md (effort=high)
+[02:51:39] 選定: Quarterly Journal of Economics | Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data
+[02:51:39] === research ===
+[02:51:39] claude実行: research.md (effort=max)
+[03:12:52] 調査 失敗(1/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 7:20am (Asia/Tokyo)
+
+[03:13:12] claude実行: research.md (effort=max)
+[03:13:13] 調査 失敗(2/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 7:20am (Asia/Tokyo)
+
+[03:13:33] 失敗 step=research: claude失敗 rc=1: You've hit your 5-hour limit · resets 7:20am (Asia/Tokyo)
+
+[03:13:33] Traceback (most recent call last):
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 167, in main
+    retry(lambda k: (claude("research.md", run, log, timeout=4200, effort="max"), need(run, "dossier.md")), 2, log, "調査")
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 68, in retry
+    raise last
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 63, in retry
+    return fn(k)
+           ^^^^^
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 167, in <lambda>
+    retry(lambda k: (claude("research.md", run, log, timeout=4200, effort="max"), need(run, "dossier.md")), 2, log, "調査")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 48, in claude
+    raise RuntimeError(f"claude失敗 rc={r.returncode}: {(r.stderr or r.stdout or '')[-500:]}")
+RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 7:20am (Asia/Tokyo)
+
+

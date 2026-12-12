@@ -1,0 +1,33 @@
+{
+ "doi": "10.1093/qje/qjag054",
+ "title": "Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data",
+ "authors": "Pierre-Loup Beauregard, Thomas Lemieux, Derek Messacar, Raffaele Saggio",
+ "journal": "Quarterly Journal of Economics",
+ "year": 2026,
+ "lane": "journal",
+ "field": "other",
+ "topic_tags": ["労働組合", "賃金プレミアム", "企業間賃金格差", "AKM固定効果", "レント分配", "労使交渉"],
+ "why_selected": "「なぜ労働組合のある会社は給料が高いのか」は働く人が実感しやすい疑問で、素朴な説明(組合が強いから)を『半分正しい』と判定しやすい。カナダの労使マッチデータで、組合企業の賃金上乗せ約15 log points のうち約4割が生産性差、残りが組合のレント獲得という分解を示し、直感とのズレがある。日本は企業別組合・春闘・組合組織率低下という文脈があり、統計(毎月勤労統計・労働組合基礎調査)と接続できる。直近4本(退職ボーナス、娘と管理職、職務等級、内部昇進vs外部採用)と主題が重ならず、賃金構造の話は職務等級(12/11)とやや近いが、組合・交渉という別の論点である。",
+ "scores": [
+  {"doi": "10.1093/qje/qjag054", "title": "Why Do Union Jobs Pay More?", "total": 26, "note": "日常疑問への変換◎、日本統計と接続◎、素朴説明を崩せる◎、QJE。全文は403で取れず抄録+NBER Digest/WP要約止まり(減点)。"},
+  {"doi": "10.1093/jeea/jvag070", "title": "The Scope of Statistical Discrimination: An Experimental Study on Gender Barriers in Tech", "total": 24, "note": "『なぜ会社は女性応募者のスキルを低く見積もるのか』と変換可、追加情報で格差が消える点が意外。ただしジェンダー主題は12/10・12/11と近く、全文PDFも本文抽出できず。次点。"},
+  {"doi": "10.1002/smj.70133", "title": "Pay-for-prominence", "total": 21, "note": "ネットワーク指標連動報酬で離職が増える準実験。面白いが12/07の報酬・離職テーマと近く、経営学誌でインサイダー計量の度合いも弱い。"},
+  {"doi": "10.1257/aeri.20250406", "title": "Bonus Question: Flexible Incentive Pay and Unemployment Dynamics", "total": 19, "note": "賃金の変動が失業に効かない=努力が動くため、という逆説は面白いが理論のみで日本統計との接続・図示が難しい。"},
+  {"doi": "10.1287/mnsc.2024.07082", "title": "Contest or Contract", "total": 18, "note": "コンテストは模倣を生み質が下がる。オンライン市場限定で日本の職場への接続が弱い。"},
+  {"doi": "10.1177/01492063261508015", "title": "Pay Transparency and Negative Peer-Directed Behavior", "total": 17, "note": "賃金開示の副作用。質問票・実験が中心で識別が弱く、因果の厳密さで劣る。"},
+  {"doi": "10.1093/qje/qjag057", "title": "Labor Market Tightness and the Reversal of Inequality Trends in Germany", "total": 17, "note": "良い論文だがマクロ寄りで人事経済学の主題から遠い。"},
+  {"doi": "10.3982/ecta22079", "title": "Informal Redistribution Through Work", "total": 15, "note": "ウガンダの非公式経済が舞台で日本との接続が難しい。"},
+  {"doi": "10.1257/jep.20261508", "title": "The Role of Organization in Firm-Sponsored Training", "total": 16, "note": "研修投資の企業差。サーベイ論文で単一の決定的証拠にしにくい。"},
+  {"doi": "10.1093/restud/rdag137", "title": "Committing to Grow: Employment Targets and Firm Dynamics", "total": 14, "note": "東独民営化の雇用目標。構造モデル中心で日常疑問への変換が難しい。"}
+ ],
+ "access": {
+  "level": "抄録のみ",
+  "urls": [
+   "https://academic.oup.com/qje/advance-article/doi/10.1093/qje/qjag054/9013333",
+   "https://ideas.repec.org/p/nbr/nberwo/33740.html",
+   "https://www.nber.org/papers/w33740",
+   "https://www.nber.org/digest/202508/unpacking-union-wage-premium"
+  ]
+ },
+ "video_angle": "組合のある会社は約15 log points 高く払うが、そのうち組合が『奪った』分はせいぜい6割で、残りは組合企業がもともと稼ぐ力の高い会社だったからという分解が謎の核になる。同じ人が組合職場と非組合職場を移った時の賃金差で見ると組合効果は約9〜11 log points に縮み、日本の企業別組合と春闘の賃上げ率に照らして『組合の強さ』とは何かを問える。"
+}

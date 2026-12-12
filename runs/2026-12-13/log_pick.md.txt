@@ -1,0 +1,7 @@
+done
+
+補足: 選んだ論文は、QJE の「Why Do Union Jobs Pay More?」(10.1093/qje/qjag054)です。全文は読めませんでした。NBER と OUP が 403 を返し、PDF の本文も抽出できませんでした。確認できたのは、QJE の抄録、NBER WP 33740 の抄録(IDEAS 経由)、NBER Digest の要約です。`pick.json` の `access.level` は「抄録のみ」にしてあります。
+
+`pick.json` の `video_angle` にある「組合が奪った分はせいぜい6割」は、NBER Digest の約60%という記述に基づきます。抄録は「約4割が生産性差」とだけ書いています。次点は JEEA の統計的差別の論文です。
+
+--- stderr ---
