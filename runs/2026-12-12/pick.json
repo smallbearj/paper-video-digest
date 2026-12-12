@@ -1,0 +1,23 @@
+{
+ "doi": "10.1287/orsc.2024.19538",
+ "title": "Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?",
+ "authors": "Aleksandra Gregoric, Takao Kato, Casper B. L. Larsen",
+ "journal": "Organization Science",
+ "year": 2026,
+ "lane": "journal",
+ "field": "personnel",
+ "topic_tags": ["内部昇進", "外部採用", "内部労働市場", "従業員代表(労働者取締役)", "管理職登用", "リテンション"],
+ "why_selected": "「なぜ会社は管理職を外から採らず、社内から昇進させるのか(させないのか)」という働く人の痛みの疑問に直結する。素朴な説明『社員の発言力が強い会社は、力ずくで身内を昇進させる(人事の歪み)』を、デンマーク2001-2017の労使結合データ(従業員の取締役会代表制の有無)で『実は内部労働市場の効率が上がるから』と崩しており、直感とのズレがある。著者の一人Takao Katoは日本企業・インサイダー計量の第一人者で、日本の内部昇進慣行・勤続の短期化・転職志向の高まりと接続しやすい。直近3本(退職ボーナス、娘と管理職、職務等級)と主題が重ならない。",
+ "scores": [
+  {"doi": "10.1287/orsc.2024.19538", "title": "Democratic Organizing and Contemporary Managerial Talent Markets", "total": 26, "note": "テーマ適合(インサイダー/人事)5・新しさ5・識別3(関連付け中心で因果は弱い)・意外性5(力ずく説を否定)・見せやすさ4・非重複4。日本接続が強い。WP版(IZA DP17304)あり"},
+  {"doi": "10.1002/smj.70133", "title": "Pay-for-prominence", "total": 22, "note": "インセンティブ→ネットワーク→離職の準実験で面白いが、WP全文は別論文(ASQ版)しか確認できず日本接続も弱い"},
+  {"doi": "10.3386/w35950", "title": "Training Your Replacement: Worker Incentives and the Pace of Automation", "total": 21, "note": "AI時代に刺さる謎だが純理論で識別がない。抄録・WP版は存在確認のみ"},
+  {"doi": "10.1093/qje/qjag054", "title": "Why Do Union Jobs Pay More?", "total": 21, "note": "識別は強いが組合主題で人事経済学としては周辺。日本接続も弱め"},
+  {"doi": "10.3982/ecta22079", "title": "Informal Redistribution Through Work", "total": 20, "note": "ウガンダのインフォーマル経済で、日本の統計と接続しにくい"},
+  {"doi": "10.1257/aeri.20250406", "title": "Bonus Question: Flexible Incentive Pay and Unemployment", "total": 19, "note": "理論でマクロ寄り。動画化しづらい"},
+  {"doi": "10.1093/qje/qjag059", "title": "Earnings Instability", "total": 19, "note": "米国行政データで強いが、人事経済学というより所得リスク"},
+  {"doi": "10.1177/00018392261493033", "title": "Looking the Part?", "total": 19, "note": "採用差別のフィールド+実験で明快。ただし2日前の管理職・ジェンダー系の論文と近い"}
+ ],
+ "access": {"level": "抄録のみ", "urls": ["https://doi.org/10.1287/orsc.2024.19538", "https://docs.iza.org/dp17304.pdf", "https://econpapers.repec.org/RePEc:iza:izadps:dp17304"]},
+ "video_angle": "社員が取締役会に席を持つ会社ほど、管理職を社内から昇進させる。これは『発言力で身内を押し込む』せいだと思いたくなるが、データはむしろ逆で、社内の人材情報が経営に届き、辞めにくくなるからだと読める。日本の内部昇進中心の慣行や勤続の短期化と並べ、『社内昇進は優遇か合理性か』を推理する。"
+}

@@ -1,0 +1,1392 @@
+{
+ "since": "2026-10-13",
+ "n_total": 748,
+ "journals": [
+  [
+   "American Economic Review",
+   25
+  ],
+  [
+   "Econometrica",
+   17
+  ],
+  [
+   "Journal of Political Economy",
+   19
+  ],
+  [
+   "Quarterly Journal of Economics",
+   13
+  ],
+  [
+   "Review of Economic Studies",
+   24
+  ],
+  [
+   "Journal of Labor Economics",
+   27
+  ],
+  [
+   "Journal of Human Resources",
+   10
+  ],
+  [
+   "ILR Review",
+   7
+  ],
+  [
+   "Labour Economics",
+   20
+  ],
+  [
+   "Journal of the European Economic Association",
+   14
+  ],
+  [
+   "Review of Economics and Statistics",
+   10
+  ],
+  [
+   "AEJ: Applied Economics",
+   0
+  ],
+  [
+   "AEJ: Economic Policy",
+   17
+  ],
+  [
+   "AEJ: Microeconomics",
+   17
+  ],
+  [
+   "AER: Insights",
+   10
+  ],
+  [
+   "Economic Journal",
+   21
+  ],
+  [
+   "Journal of Economic Perspectives",
+   11
+  ],
+  [
+   "Journal of Economic Literature",
+   20
+  ],
+  [
+   "RAND Journal of Economics",
+   2
+  ],
+  [
+   "Journal of Law, Economics, and Organization",
+   3
+  ],
+  [
+   "Management Science",
+   93
+  ],
+  [
+   "Quantitative Economics",
+   12
+  ],
+  [
+   "Journal of Econometrics",
+   16
+  ],
+  [
+   "Journal of Economic Behavior & Organization",
+   50
+  ],
+  [
+   "Journal of Public Economics",
+   30
+  ],
+  [
+   "Journal of Development Economics",
+   26
+  ],
+  [
+   "Journal of Population Economics",
+   14
+  ],
+  [
+   "Industrial Relations",
+   12
+  ],
+  [
+   "British Journal of Industrial Relations",
+   9
+  ],
+  [
+   "Journal of Labor Research",
+   3
+  ],
+  [
+   "Journal of Economics & Management Strategy",
+   7
+  ],
+  [
+   "Journal of Industrial Economics",
+   5
+  ],
+  [
+   "Journal of Law and Economics",
+   8
+  ],
+  [
+   "Personnel Psychology",
+   5
+  ],
+  [
+   "Journal of Applied Psychology",
+   32
+  ],
+  [
+   "Academy of Management Journal",
+   6
+  ],
+  [
+   "Administrative Science Quarterly",
+   11
+  ],
+  [
+   "Organization Science",
+   17
+  ],
+  [
+   "Strategic Management Journal",
+   16
+  ],
+  [
+   "Human Resource Management",
+   11
+  ],
+  [
+   "Journal of Management",
+   18
+  ],
+  [
+   "Human Resource Management Review",
+   6
+  ],
+  [
+   "International Journal of Human Resource Management",
+   27
+  ],
+  [
+   "Journal of Organizational Behavior",
+   9
+  ],
+  [
+   "Journal of Operations Management",
+   2
+  ],
+  [
+   "Manufacturing & Service Operations Management",
+   35
+  ],
+  [
+   "NBER Working Paper",
+   160
+  ]
+ ],
+ "candidates": [
+  {
+   "doi": "10.1287/orsc.2024.19538",
+   "title": "Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?",
+   "authors": "Aleksandra Gregoric, Takao Kato, Casper B. L. Larsen",
+   "journal": "Organization Science",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-26",
+   "abstract": "We develop and empirically examine a theoretical framework explaining the relationship between democratic organizing and firms’ propensity to staff management positions through internal promotion rather than external hiring. Conventionally, the advantages of promoting through internal labor markets (ILM) have rested on the assumption that workers value intra-firm careers and anticipate remaining with the same employer for a longer term. These advantages may prove harder to attain in contemporary labor markets, given that declining tenure and workers’ growing preference for inter-firm careers possibly reduce the information advantage of ILM and undermine internal candidate retention. We propose that firms with more democratic organizing are less susceptible to these ILM challenges, enjoy higher benefits from recruiting internally and are thus more likely to fill management positions through internal promotion. Using longitudinal employer-employee linked data for Danish firms from 2001 to 2017, we find that firms with worker board representation (WBR), one form of more democratic organizing, are more likely than firms without WBR to fill management positions through internal promotion rather than external hiring. This association is stronger where (i) worker representatives have broader intra-firm experience and are more likely to possess promotion-relevant information; (ii) more managers and professionals have peers serving as worker representatives on the board. These results are consistent with a higher economic viability of internal promotion in firms with more democratic organizing, and largely inconsistent with the conventional account of powerful workers distorting firms’ hiring choices. Interviews with worker directors and human resource professionals illustrate t",
+   "url": "https://doi.org/10.1287/orsc.2024.19538",
+   "score": 43
+  },
+  {
+   "doi": "10.1257/aeri.20250406",
+   "title": "Bonus Question: How Does Flexible Incentive Pay Affect Unemployment Dynamics?",
+   "authors": "Meghana Gaur, John Grigsby, Jonathon Hazell, Abdoulaye Ndiaye",
+   "journal": "AER: Insights",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-01",
+   "abstract": "We introduce dynamic incentive contracts into a model of unemployment fluctuations. Our main result is that wage cyclicality from incentives does not affect the response of unemployment to productivity shocks. The response of unemployment is the same, to a first order, in two economies: one with flexible incentive pay and another with exogenously fixed wages. This equivalence is due to movements in effort. Under the optimal incentive contract, firms' profits do not change when wages fall because the effort of the worker falls too. (JEL E24, J24, J31, J41, J63, J64, L25)",
+   "url": "https://doi.org/10.1257/aeri.20250406",
+   "score": 40
+  },
+  {
+   "doi": "10.1257/aer.20240766",
+   "title": "Union Bargaining Power and the Amenity-Wage Trade-Off",
+   "authors": "Lorenzo Lagos",
+   "journal": "American Economic Review",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-01",
+   "abstract": "This paper studies how collective bargaining affects wages and amenities. By merging collective bargaining agreements (CBAs) to linked employer-employee data in Brazil, I combine rich contracted amenities with wage information. I implement a difference-in-differences strategy that exploits a court ruling enforcing CBA continuation (i.e., ultra-activity) to estimate the effects of union bargaining power. Strengthening unions raises wages and amenities without reducing employment—increasing retention despite some labor-labor substitution. A revealed-preference approach shows that amenities account for 45 percent of total compensation gains. These findings suggest that collective bargaining can offset monopsony power, but employers retain the right-to-manage workforce composition. (JEL J31, J32, J42, J51, J52, O15)",
+   "url": "https://doi.org/10.1257/aer.20240766",
+   "score": 32
+  },
+  {
+   "doi": "10.1177/00018392261493033",
+   "title": "Looking the Part? How Candidates’ Race and Attire Shape Employers’ Hiring Decisions in a Low-Wage Labor Market",
+   "authors": "Tiantian Yang, Jiayi Bao, Tianna Barnes, Ming D. Leung",
+   "journal": "Administrative Science Quarterly",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-03",
+   "abstract": "Racial disparities in employment persist in the United States, particularly in low-wage labor markets in which employers frequently cite self-presentation, especially attire, as a basis for hiring decisions. Yet, whether improving professional attire yields equal returns across racial groups remains largely unexamined. Drawing on status characteristics theory, we argue that professional attire functions as an ambiguous proxy for unobservable traits such as motivation and reliability, making it susceptible to racialized interpretations. We predict that professional attire will yield weaker hiring returns for Black candidates than for their White counterparts and that perceived professionalism mediates this gap. We test these arguments using data from a gig-staffing platform comprising over 1 million job applications with profile photos, supplemented by a preregistered experiment that manipulates attire within candidates, using two photos of each candidate: one in professional attire, one in casual. The results converge across field and experimental data. Professional attire improves hiring prospects overall but yields substantially smaller returns for Black candidates. Moderated mediation tests confirm that perceived professionalism drives this disparity, such that race discounts how attire translates into perceived professionalism and how perceived professionalism translates into hiring. The racial gap attenuates in customer-facing roles in which appearance is task relevant. These findings challenge supply-side accounts of hiring inequality and reveal how a demand-side interpretation of equivalent signals perpetuates racial disadvantages.",
+   "url": "https://doi.org/10.1177/00018392261493033",
+   "score": 31
+  },
+  {
+   "doi": "10.1093/qje/qjag054",
+   "title": "Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data",
+   "authors": "Pierre-Loup Beauregard, Thomas Lemieux, Derek Messacar, Raffaele Saggio",
+   "journal": "Quarterly Journal of Economics",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-05",
+   "abstract": "We use Canadian matched employer-employee data to assess the sources of the union pay premium. After controlling for worker heterogeneity using the two-way fixed effects approach of Abowd, Kramarz, and Margolis (AKM), we find that unionized firms pay about 15 log points more than non-unionized firms. Forty percent of this gap is linked to productivity differences between unionized and non-unionized firms as measured by value added per worker. The remaining gap reflects unions’ ability to extract more rents for workers. Our estimates imply that unions raise pay among unionized workers by around 9 log points, with considerable heterogeneity by industry and firm birth cohorts. The union effect grows to about 11 log points in an extension of the AKM approach where unions also affect the returns to unobservable worker characteristics.",
+   "url": "https://doi.org/10.1093/qje/qjag054",
+   "score": 29
+  },
+  {
+   "doi": "10.1111/irel.70056",
+   "title": "Beyond Union Membership: Wage Formation and Collective Institutions",
+   "authors": "Fredrik B. Kostøl, Elin W. Svarstad",
+   "journal": "Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-23",
+   "abstract": "Using linked Norwegian employer‐employee register data for 2016–2023, we examine how union membership, workplace union density, and collective agreement coverage relate to wages. Union membership, workplace union density, and collective agreement coverage represent distinct dimensions of collective presence and should not be treated as conceptually equivalent. We find that union members earn more than non‐members irrespective of coverage, while the relationship between wages and union density depends on membership and coverage. Collective agreements are not associated with a uniform wage premium. However, covered firms have smaller white‐collar wage premia and a weaker relationship between wages and productivity for white‐collar workers.",
+   "url": "https://doi.org/10.1111/irel.70056",
+   "score": 24
+  },
+  {
+   "doi": "10.1111/irel.70053",
+   "title": "Gender Gaps in AI Skill Acquisition and Labor Market Returns",
+   "authors": "Ting Ren, Xuhang Shen",
+   "journal": "Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-10",
+   "abstract": "Using resumes from a major Chinese online recruitment platform, we document gender gaps in reported AI skills and their labor‐market associations. Women are less likely to report AI skills. Gelbach decompositions show that major choice, occupational sorting, and complementary skills account for part of this gap, while a sizable residual remains. Reported AI skills are associated with higher wages, but the association is weaker for women. Women with AI skills also sort less into AI‐requiring jobs. Employer responses improve when applicants' reported AI skills match job requirements, with no statistically significant gender difference detected.",
+   "url": "https://doi.org/10.1111/irel.70053",
+   "score": 24
+  },
+  {
+   "doi": "10.1257/jep.20261508",
+   "title": "The Role of Organization in Firm-Sponsored Training",
+   "authors": "David J. Deming, Raffaella Sadun, Christopher Stanton",
+   "journal": "Journal of Economic Perspectives",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-01",
+   "abstract": "Some firms are more likely than others to invest in workers’ skills. We document this phenomenon and discuss its implications in light of models of firm-sponsored skills training. The data show that better managed firms, even in the same industries and labor markets, are more likely to train, while training clusters around either managerial or frontline worker development. We argue that organizational differences provide incentives for firms to train beyond traditional explanations that focus on labor market frictions. We illustrate how organizational heterogeneity can generate training investments through a knowledge hierarchy framework where top managers with different skills build bespoke organizations tailored to their unique needs. This, in turn, makes general skill firm specific, allowing firms to capture returns on training investment.",
+   "url": "https://doi.org/10.1257/jep.20261508",
+   "score": 24
+  },
+  {
+   "doi": "10.1093/restud/rdag137",
+   "title": "Committing to Grow: Employment Targets and Firm Dynamics",
+   "authors": "Ufuk Akcigit, Harun Alp, André Diegmann, Nicolas Serrano-Velarde",
+   "journal": "Review of Economic Studies",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-09",
+   "abstract": "We study the firm-level and aggregate effects of government-imposed employment targets. We develop a dynamic general equilibrium model with heterogeneous firms and endogenous productivity growth in which penalties for below-target hiring generate a polarization mechanism: low-productivity firms exit, while others expand employment beyond efficient levels, and firms invest in productivity to avoid future penalties. We test and confirm the model’s firm level predictions using unique contractual data on more than 18,000 employment commitments from the East German privatization, exploiting quasi-random variation in the assignment of privatizers to firms. Quantitatively, employment targets reduce unemployment and raise welfare in the short run, but these effects fade as distorted labor allocations and weakened investment incentives slow aggregate productivity growth, leaving no lasting welfare gains. We also evaluate how alternative designs for employment-protection (e.g., the choice between mandates and subsidies, the structure of targets) impact misallocation and the resulting short- and long-run outcomes.",
+   "url": "https://doi.org/10.1093/restud/rdag137",
+   "score": 22
+  },
+  {
+   "doi": "10.1177/01492063261508015",
+   "title": "Explaining the Impact of Pay Transparency on Negative Peer-Directed Behavior: The Role of Social Mindfulness",
+   "authors": "Ilanit SimanTov-Nachlieli, Peter Bamberger",
+   "journal": "Journal of Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-09",
+   "abstract": "This research advances understanding of when and why pay transparency (PT) may foster employees’ negative peer-directed behavior, extending beyond well-established injustice-based explanations. Drawing on evidence that threatening workplace stimuli can shift employees’ attention inward and away from others, we theorize that, among employees who perceive themselves as relatively underpaid, higher PT reduces social mindfulness (SM)—attentiveness to coworkers’ needs and interests—which, in turn, promotes negative peer-directed behaviors. A preliminary study found that employees who report higher levels of PT in their organization showed reduced SM when perceiving their pay position as relatively lower (but not higher) than that of peers. Study 1, a two-wave study, further showed that employees reporting higher PT levels who perceive their pay position as lower (but not higher) indicated increased self-focus cognitions, sequentially associated with reduced SM (measured at T1), which was in turn linked to increased counterproductive work behaviors targeting peers (measured at T2). Studies 2 and 3, experiments manipulating PT (high PT vs. secrecy/no-PT in Studies 2a–2b, and high PT vs. low PT in Study 3), revealed the unique role of SM in mediating the effect of PT on deceptive behavior targeting fellow participants whose pay was not visible to the participants. As theorized, the negative effect of PT on SM emerged only among lower-paid participants, not among similarly paid (Studies 2a–2b) or higher-paid (Study 2b) participants. Together, these studies reveal a complementary process through which PT may adversely affect employees’ treatment of their broader peer environment, clarifying its potential negative behavioral consequences.",
+   "url": "https://doi.org/10.1177/01492063261508015",
+   "score": 21
+  },
+  {
+   "doi": "10.1177/00197939261507985",
+   "title": "Pay Clauses in Public Procurement: The Wage Impact of Collective Bargaining Compliance Laws in Germany",
+   "authors": "Vinzenz Pyka",
+   "journal": "ILR Review",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-04",
+   "abstract": "Using administrative data from Germany, the author provides first evidence on the wage effects of collective bargaining compliance laws. These laws require establishments receiving public contracts to pay wages set by a representative collective agreement, even if they are not formally bound by one. Leveraging variation in the timing of law implementation across federal states and focusing on the public transport sector—where regulation is uniform and demand is driven solely by state-level needs—dynamic treatment effects are estimated using event-studies. The results indicate that within five years of the law’s implementation, wage increases were on average 2.9 to 4.6% higher in federal states with such a law compared to those without—but only in East Germany. Importantly, these wage effects did not reduce employment. These findings highlight the potential of such laws to secure collectively agreed wages in times of declining collective bargaining coverage.",
+   "url": "https://doi.org/10.1177/00197939261507985",
+   "score": 21
+  },
+  {
+   "doi": "10.1093/qje/qjag057",
+   "title": "Labor Market Tightness and the Reversal of Inequality Trends in Germany",
+   "authors": "Christian Dustmann, Martin Friedrich, Carl Gergs, Uta Schönberg",
+   "journal": "Quarterly Journal of Economics",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-11",
+   "abstract": "Germany experienced a sharp rise in wage inequality over the two decades leading up to the Great Recession. However, a remarkable trend reversal occurred in 2010—well before the introduction of the minimum wage in 2015—when wages at the bottom of the distribution began to grow more rapidly than those higher up. This paper attributes the reversal to an increasingly tight labor market after the Great Recession, supported by strong domestic demand, and operating through several interrelated and mutually reinforcing channels. Consistent with this hypothesis, job-to-job transition rates and between-job wage growth rose markedly after the recession, especially for workers at the lower rungs of the job ladder. Concurrently, workers increasingly moved from low-paying to higher-paying firms, compressing the worker-weighted distribution of firm wage premia. Tighter labor markets also reduced assortative matching between workers and firms, lowered the skill premium, and weakened firms’ monopsony power.",
+   "url": "https://doi.org/10.1093/qje/qjag057",
+   "score": 21
+  },
+  {
+   "doi": "10.1093/jeea/jvag070",
+   "title": "The Scope of Statistical Discrimination: An Experimental Study on Gender Barriers in Tech",
+   "authors": "Jan Feld, Edwin Ip, Andreas Leibbrandt, Joseph Vecci",
+   "journal": "Journal of the European Economic Association",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-31",
+   "abstract": "Women are significantly underrepresented in the technology sector. We design an experimental study using field data to identify the role of statistical discrimination in job applicant assessments. First, we measure the programming skills of job applicants for a programming job. Then, we recruit a large sample of employers consisting of human resource and tech professionals and incentivize them to predict the performance of these applicants based on their standardized resumes. We find no significant gender differences in programming skills. However, consistent with statistical discrimination, we find employers perceive female applicants to be significantly less skilled. We also provide experimental evidence that the perceived gender skill gap can be readily eliminated. Employers who were randomized to have access to additional information such as aptitude or personality do not believe that there are gender differences in programming skills. Together, these findings suggest that tech employers believe women are less skilled programmers. Nonetheless, in the context of hiring, the scope for statistical discrimination may be limited in practice as employers often have access to more information when assessing applicants.",
+   "url": "https://doi.org/10.1093/jeea/jvag070",
+   "score": 21
+  },
+  {
+   "doi": "10.1093/jeea/jvag065",
+   "title": "National Wage Contracts, Monopsony, and Welfare in a North-South Economy",
+   "authors": "Emanuele Ciani, Alberto Dalmazzo, Guido de Blasio",
+   "journal": "Journal of the European Economic Association",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-19",
+   "abstract": "In countries characterised by significant geographical disparities in productivity, nationwide labour contracts may cause local unemployment by preventing the adjustments that would occur in a competitive labour market. Here, we argue, however, that when there are mobility frictions and monopsony power, nationwide contracts may still be preferable to local contracts. Using a spatial general equilibrium model calibrated on the Italian North-South divide, we suggest that nationwide wage contracts may still lead to narrower regional welfare gaps if monopsony power is sufficiently strong in low-productivity areas.",
+   "url": "https://doi.org/10.1093/jeea/jvag065",
+   "score": 21
+  },
+  {
+   "doi": "10.1111/bjir.70088",
+   "title": "Unions and Artificial Intelligence: Negotiating Technological Change in the Norwegian Financial Sector",
+   "authors": "Fredrik Bakkemo Kostøl, Sander I. Harefallet, Marcus B. Monsvoll",
+   "journal": "British Journal of Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-27",
+   "abstract": "Artificial intelligence (AI) is spreading rapidly in the workplace, yet evidence on how unions respond to and shape its adoption remains limited. This article examines union engagement with AI in the Norwegian financial sector. Using a mixed‐methods design, we combine register analysis, a survey of union representatives and a case study of Microsoft Copilot's roll‐out in a major Nordic financial corporation. The register analysis shows a modest but robust positive association between unionisation and occupational AI exposure, indicating that unionised workers are somewhat more concentrated in occupations whose tasks are potentially affected by AI. Qualitative evidence shows that union representatives adopt a pragmatic stance: They accept AI's potential benefits but emphasise governance rules, inclusive training and the protection of employee interests. In practice, union engagement centres on conditions of use, particularly monitoring, data use and competence development, whereas core adoption decisions remain largely management‐driven. The findings highlight a central limit of institutionalised worker participation: Involvement in implementation does not necessarily extend to control over technological choices or the distribution of productivity gains.",
+   "url": "https://doi.org/10.1111/bjir.70088",
+   "score": 20
+  },
+  {
+   "doi": "10.1287/mnsc.2024.07082",
+   "title": "Contest or Contract: Assessing the Effectiveness of Contests in Online Labor Markets",
+   "authors": "Jason Chan, Jiahui Mo, Tingting Nian, Nila Zhang",
+   "journal": "Management Science",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-29",
+   "abstract": "Online labor markets have become increasingly popular among companies seeking global access to workers. Some platforms have adopted a contest-based scheme, allowing employers to review multiple submissions before selecting the best one. This practice raises a crucial question: Given a predefined budget, should employers choose a contest or contract scheme for tasks? This study examines the comparative effectiveness of contests versus contracts in achieving better job outcomes, focusing on design tasks characterized by high uncertainty. Using a comprehensive data set from a leading online labor market, we employ multiple empirical strategies, combined with machine learning and text mining techniques, to examine the impact of compensation schemes on job quality. Our results suggest that contract-based jobs yield better performance than contests in the context of ideation tasks. Further analysis, such as examining image similarity among pairwise solutions within a task, identifies “copying” behaviors as a key mechanism undermining the effectiveness of contests. In the public setting of contests, workers can observe others’ submissions and revise their own, leading to imitation rather than innovation. As competition intensity increases, workers have weaker incentives to exert effort, reducing solution quality. Consequently, the negative incentive effects in contests outweigh both the potential positive incentive and parallel effects. Moreover, although information availability can enhance work quality, contests inherently offer limited informational advantages compared with contracts. Taken together, our findings suggest that contract-based schemes are more effective than contests for design tasks, offering important implications for both employers and platform designers in",
+   "url": "https://doi.org/10.1287/mnsc.2024.07082",
+   "score": 20
+  },
+  {
+   "doi": "10.1093/ej/ueag138",
+   "title": "Union Membership and Native-Immigrant Labour Market Gaps",
+   "authors": "Samuel Dodini, Alexander Willén, Julia Li Zhu",
+   "journal": "Economic Journal",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-28",
+   "abstract": "We estimate the causal effects of union membership on labour market outcomes for natives and immigrants, exploiting quasi-experimental variation from large increases in Norway’s tax deduction for union dues. Union membership raises earnings and improves employment protection for native workers, while the private returns for non-Western immigrants are substantially smaller and often close to zero. Complementary survey evidence suggests that this gap is not explained by differences in information, preferences, or engagement with unions: immigrants receive similar information when joining, report similar preferences over job amenities, and are more likely than natives to seek union assistance. Instead, the combined administrative and survey evidence is consistent with differences in union-side behaviour. Immigrants report lower satisfaction after contacting unions for support and are more likely to believe that native workers and those with strong local networks receive greater benefits from membership. The impact is most pronounced in concentrated labour markets, indicating that relying on unions to address monopsony-based market failures may unintentionally amplify group inequalities.",
+   "url": "https://doi.org/10.1093/ej/ueag138",
+   "score": 20
+  },
+  {
+   "doi": "10.1002/smj.70133",
+   "title": "Pay‐for‐prominence: The (un)intended consequences of monetary incentives on employees' networks and attrition",
+   "authors": "Alessandro Iorio, Giuseppe Soda, Brandy Aven",
+   "journal": "Strategic Management Journal",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-10-22",
+   "abstract": "Research Summary We introduce the concept of pay‐for‐prominence , a system where employees are monetarily incentivized to become knowledge hubs in the intrafirm network and examine its effects on employees' networks and attrition. Integrating social network theory with relational incentives theory, we argue that pay‐for‐prominence motivates strategic networking behaviors that lead to the emergence of prominent connectors. However, these changes are associated with higher attrition as employees are preoccupied with networking, thus suggesting a trade‐off between enhanced connectivity in the short term and the risk of network fragmentation in the long term. Using a field quasi‐experiment in a multinational firm, we show that organizations can successfully incentivize employees' network prominence, but doing so may produce unintended consequences. Managerial Summary We examine the impact of using monetary incentives to encourage employees to become knowledge hubs in the workplace informal network—a term we label pay‐for‐prominence. We find that offering monetary rewards based on network metrics encourages employees to broaden their connections, enhancing knowledge flows within the firm. However, employees who become more socially prominent experience higher attrition than those who do not, as they become preoccupied with networking. Therefore, while incentivizing networking can improve knowledge sharing, it also requires careful management to avoid unintended consequences, such as the exit of key players that could cause fragmentation of the social network. Managers should weigh the benefits of increased connectivity against the risks of fragmentation when designing incentive programs aimed at fostering informal networks.",
+   "url": "https://doi.org/10.1002/smj.70133",
+   "score": 20
+  },
+  {
+   "doi": "10.1093/qje/qjag063",
+   "title": "The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana",
+   "authors": "Esther Duflo, Pascaline Dupas, Michael Kremer",
+   "journal": "Quarterly Journal of Economics",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-11",
+   "abstract": "In 2008, we randomly awarded scholarships to a third of approximately 2,000 Ghanaian youths who qualified for secondary school but could not afford enrollment. Drawing on 15 years of follow-up data, we examine effects on education, skills, and labor market outcomes. Scholarships increased the probability of secondary school graduation from 45% to 73%, added 1.3 years of schooling, improved knowledge and skills, and raised the probability of tertiary enrollment from 18% to 25%. Labor market entry was slow as secondary school graduates repeatedly sought tertiary admission. By 2023, labor market participation was high, scholarship recipients were more likely to work for a wage, more likely to hold a public sector job (12.6% vs. 8.7% in the control group), and earned 11% more overall. The implied return to education is similar to the ordinary least squares estimate for one extra year of schooling in the control group (10%), though the experimental estimate is noisier. Effects on secondary attainment, skills, and self-employment are similar for men and women, but impacts on tertiary education and public-sector employment are significantly larger for women. Impacts on well-being diverge sharply: relative to the control group, life satisfaction is significantly higher among women who won a scholarship but lower among men.",
+   "url": "https://doi.org/10.1093/qje/qjag063",
+   "score": 19
+  },
+  {
+   "doi": "10.3982/ecta22079",
+   "title": "Informal Redistribution Through Work",
+   "authors": "Elisa Macchi, Jeremia Stalder",
+   "journal": "Econometrica",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026",
+   "abstract": "We investigate work as informal redistribution, leveraging field experiments and firm‐level survey data from Kampala, Uganda. Employers and workers consistently choose redistribution through work over cash transfers, revealing a willingness to pay for work. By randomizing work tasks—some designed to have zero marginal product—we find that production value does not explain these choices: employers pay for zero‐value work. These patterns are also inconsistent with other relational benefits, such as social image concerns or networking. Instead, motivations are normative. Experimental evidence reveals an internalized norm for redistribution through work rooted in incentive arguments on the demand side—as employers stop requiring work only when workers have verifiable emergencies—and in reciprocity and dignity from earning on the supply side. The norm shapes both the organization and measurement of production: failing to account for redistribution through work makes firms appear significantly larger and less productive than they are.",
+   "url": "https://doi.org/10.3982/ecta22079",
+   "score": 19
+  },
+  {
+   "doi": "10.1111/irel.70057",
+   "title": "Robotization and Labor‐Related Conflict: Evidence From Chinese Manufacturing Firms",
+   "authors": "Shule Yu, Xueling Yan, Richard B. Freeman",
+   "journal": "Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-02",
+   "abstract": "This paper examines whether workplace robotization is associated with formal labor disputes in China. We link China Customs robot‐import records to China Judgments Online to build a firm‐level panel of manufacturers and examine robot investment and labor disputes in China, the global leader since the late 2010s. Firms adopting robots saw larger increases in disputes, concentrated in cases adjudicated by labor courts. Robot‐related disputes focused on employment status and contract protections rather than compensation. Effects were strongest in low‐tech private firms and among less‐skilled, less‐educated workers. The findings provide insight into adjustment frictions and inform strategies to mitigate conflict.",
+   "url": "https://doi.org/10.1111/irel.70057",
+   "score": 18
+  },
+  {
+   "doi": "10.1002/smj.70140",
+   "title": "Hiring talent in technologically advanced countries: The paradox of springboarding for firms from weak intellectual property rights ( IPR ) regimes",
+   "authors": "Victor Cui, Qian Xiang, Jiatao Li, Jianqi Zhang",
+   "journal": "Strategic Management Journal",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-26",
+   "abstract": "Research Summary Anecdotes suggest that multinational enterprises (MNEs) from weak intellectual property rights (IPR) regimes often leapfrog to technological leadership by recruiting talent in advanced host countries. Yet whether—and how—such a strategy works remains unclear. Using data on 486 MNEs from 29 countries operating in the United States and interviews with skilled inventors, we uncover a paradox in the springboard‐via‐hiring logic: externally, weak home‐country IPR reputation deters skilled inventors from joining, limiting recruitment; internally, even when talent is hired, home‐country‐imprinted IPR routines constrain post‐hire learning, yielding incremental improvements. These effects are mitigated by firm‐specific exposure to host‐country patent infringement litigation. Our research suggests that springboard‐via‐hiring is institution‐based, contingent on both home‐ and host‐country IPR regimes. These findings offer implications for technology policy and MNEs' strategy amid geopolitical tension. Managerial Summary Can multinational enterprises (MNEs) from weak intellectual property rights (IPR) regimes leapfrog by hiring technical talent in advanced economies? Evidence on 486 MNEs from 29 countries operating in the US high‐technology sector suggests: weaker home‐country IPR reputations make it harder to attract skilled inventors; even after hiring, home‐imprinted IPR routines can constrain recruits' knowledge transfer, often steering outcomes toward incremental improvements. These home‐country constraints are, however, mitigated by firm‐specific exposure to US patent infringement litigation. The springboard‐via‐hiring strategy is thus institution‐based, contingent on both home‐ and host‐country IPR regimes. We accordingly offer advice on technology policy an",
+   "url": "https://doi.org/10.1002/smj.70140",
+   "score": 18
+  },
+  {
+   "doi": "10.1002/hrm.70109",
+   "title": "Growing Together or Growing Apart? The Role of Person‐Company Fit, Professional Links, and Stock‐Options Sacrifice for Employee Retention in Scale‐Ups",
+   "authors": "Petrit Ademi, Silvia Stroe",
+   "journal": "Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-26",
+   "abstract": "The scale‐up phase redefines the organizational structures, activities, and role expectations that characterized the start‐up setting early venture employees originally chose to join, thereby introducing distinctive challenges and opportunities for employee retention. This study builds on job embeddedness theory and conservation of resources theory to study employment‐continuation decisions in scale‐ups. Drawing on a decision‐making experiment and interviews with scale‐up employees, we investigate the effects of person‐company fit, professional links, and stock‐options sacrifice on employees' willingness to stay at a scale‐up. Our results show that scale‐up employees assess the resource utility of these dimensions differently depending on their individual preferences. Our study thereby advances an employee‐centric understanding of retention in scale‐ups, where staying depends on whether employees continue to find value in a venture that no longer resembles the one they joined. From a practical standpoint, this research offers important guidance for developing human resource strategies in scale‐ups, which represent a key challenge after growth‐driven professionalization has occurred.",
+   "url": "https://doi.org/10.1002/hrm.70109",
+   "score": 18
+  },
+  {
+   "doi": "10.1287/msom.2025.0059",
+   "title": "Gendered Effects of a Crisis-induced Work-from-Home Shock: A Time-Motion Study Using Digital Footprints",
+   "authors": "Kamalini Ramdas, Amalia Miller, Alp Sungu",
+   "journal": "Manufacturing & Service Operations Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "insider",
+   "date": "2026-10-19",
+   "abstract": "Problem definition: While organizations are adopting hybrid and even remote-first work schedules, the potentially gendered impact of work-from-home (WFH) on operational outcomes remains poorly understood. Methodology/results: To examine this question, we combine a crisis-induced shock (i.e., the Covid-19 lockdown) that forced a shift to WFH due to stay-at-home orders, with a novel methodology to gather contextualized digital trace data. We examine the online time allocation — akin to a time-motion study for white collars — of 1,094 individuals across various activities and industries, when in-person work related and leisure activities were abruptly curtailed by the pandemic, inducing a shift to home-based work and online activities. Analysis of over 30 million website visits reveals that overall, this crisis-induced WFH increased the time devoted to both work-related and leisure pursuits online. However, these gains are significantly larger for men, giving rise to new gender gaps. We observe notable disparities in online work and leisure activities, including on smartphones, suggesting that crisis-induced WFH reshapes workers’ daily activities differently across genders. These gender differences are amplified among parents — a pattern consistent with increased household obligations placing greater constraints on women’s ability to fully benefit from the flexibility offered by WFH. Furthermore, we observe a substantial relative decline in women’s job search activities after the WFH shock, also corroborated using a large, external dataset from a major online recruitment platform. Managerial implications: These results underscore how sudden WFH mandates as response to a major crisis can differentially affect women’s work, employment prospects and long-term career trajector",
+   "url": "https://doi.org/10.1287/msom.2025.0059",
+   "score": 18
+  },
+  {
+   "doi": "10.3982/qe2409",
+   "title": "Worker‐side discrimination: Beliefs and preferences",
+   "authors": "Md Moshi Ul Alam, Mehreen Mookerjee, Sanket Roy",
+   "journal": "Quantitative Economics",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026",
+   "abstract": "When agents choose among options with unobserved attributes to maximize expected utility, their choices conflate preferences with beliefs about those attributes. We develop a novel theory‐driven identification strategy for such settings, showing that compensating differentials separately identify beliefs from preferences. Noting that workers' preferences and beliefs shape labor market outcomes, yet remain understudied, we apply our method to provide the first evidence on the distribution of workers' preferences over manager gender, and their beliefs about managers' mentoring ability. In the absence of information on manager mentoring ability, workers are indifferent to manager gender. However, upon receiving information on manager mentorship ability, workers prefer to work for female managers, willing to forgo 1.7% of average annual wages. Hence, absent additional information, workers believe female managers are worse mentors (1.6% wage equivalent). Nonparametric estimates of the distributions reveal that 76% prefer female managers with mentoring information, and 67% believe male managers are better mentors absent information. Machine learning algorithms show that individuals with higher education are less likely to hold such beliefs. These beliefs are primarily driven by perceptions that women are less competent. Evidence suggests these beliefs are biased, highlighting scope for information‐based policy interventions.",
+   "url": "https://doi.org/10.3982/qe2409",
+   "score": 18
+  },
+  {
+   "doi": "10.1287/mnsc.2025.02206",
+   "title": "Proximity-Based Delivery Policies: Efficiency, Coverage, and Fairness",
+   "authors": "Zhongbin Wang, Shiliang Cui, Yongjian Li, Qian Zhang",
+   "journal": "Management Science",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-23",
+   "abstract": "The growing demand for rapid food and grocery delivery has prompted many restaurants and retailers to develop their own on-demand delivery services. Although hiring additional couriers can expand delivery capacity, it is often prohibitively costly. As a cost-effective alternative, we propose a proximity-based delivery (PBD) policy that prioritizes the delivery of orders from customers located closer to the vendor, in contrast to the traditional first-come-first-served (FCFS) approach. We show that PBD can substantially reduce average delivery delays without requiring additional couriers; however, it may raise fairness concerns, because distant customers experience longer wait times, potentially shrinking market coverage and exacerbating service disparities. To address this issue, we introduce an incentive-compatible PBD (IP) policy, where nearby customers are incentivized to pay for priority, whereas distant customers receive compensation to offset longer delays. We demonstrate that this mechanism can restore fairness to levels comparable to FCFS while preserving efficiency, expanding market demand, and enhancing consumer surplus, particularly in moderately dense markets with moderately delay-sensitive customers. We further show that vendors can enhance these benefits through optimal pricing and benefit from less extreme staffing adjustments due to a “pull-to-center” effect. Our findings highlight the operational, economic, and ethical dimensions of proximity-based delivery, and offer a practical framework for balancing speed, profitability, consumer welfare, and equity. Finally, we conduct a mini case study using empirical data to demonstrate the real-world applicability of our approach. This paper was accepted by Jeannette Song, operations management. Funding: Z. Wang",
+   "url": "https://doi.org/10.1287/mnsc.2025.02206",
+   "score": 17
+  },
+  {
+   "doi": "10.1093/ej/ueag131",
+   "title": "Professional Networks and the Labour Market Assimilation of Immigrants",
+   "authors": "Olof Åslund, Mattias Engdahl, Sébastien Willis",
+   "journal": "Economic Journal",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-22",
+   "abstract": "We examine how professional networks shape immigrants’ job search and labour market assimilation. Analysing displaced workers in Sweden, we show that connections to firms through conationals are especially important for immigrants’ job finding. As networks expand to include more natives, the value of such connections rises towards that seen for displaced natives. Origin homophily also predicts whether a connection provides a referral—increasing earnings and lowering turnover—rather than vacancy information. Networks account for 20 per cent of the growth in immigrants’ re-employment over their first decade after arrival; immigrants’ networks are as productive as natives’ after fifteen years.",
+   "url": "https://doi.org/10.1093/ej/ueag131",
+   "score": 17
+  },
+  {
+   "doi": "10.1177/00197939261491848",
+   "title": "Workers’ Perceptions in Concentrated Labor Markets",
+   "authors": "Simone Chinetti",
+   "journal": "ILR Review",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-18",
+   "abstract": "Does imperfect competition in the labor market influence workers’ opinions and perceptions? To address this question, this study leverages rich survey data from Italy, focusing on employees’ self-reported satisfaction, job insecurity, and beliefs about re-employment prospects combined with labor market concentration measures. Two-stage least squares (TSLS) estimates indicate that labor market concentration negatively affects workers’ satisfaction with their jobs, tasks, earnings, and employment stability. Moreover, although labor market concentration does not significantly impact self-reported job loss risk, it reduces workers’ perceived likelihood of finding and securing comparable employment positions.",
+   "url": "https://doi.org/10.1177/00197939261491848",
+   "score": 17
+  },
+  {
+   "doi": "10.3386/w35950",
+   "title": "Training Your Replacement: Worker Incentives and the Pace of Automation",
+   "authors": "Joshua Gans, Peter Landry",
+   "journal": "NBER Working Paper",
+   "tier": "WP",
+   "lane": "WP",
+   "field": "econ",
+   "date": "2026-10",
+   "abstract": "",
+   "url": "https://doi.org/10.3386/w35950",
+   "score": 17
+  },
+  {
+   "doi": "10.1177/01492063261506258",
+   "title": "Breaking Gender Norms: A Dynamic Perspective on Entering Gender-Atypical Occupations",
+   "authors": "Sophie Schellhammer, Florian Kunze",
+   "journal": "Journal of Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-25",
+   "abstract": "Occupational gender segregation remains a defining feature of labor markets worldwide, and efforts to recruit individuals into gender-atypical occupations often fail because newcomers drop out shortly after entry. Understanding what drives this early attrition requires examining the day-to-day experiences of newcomers whose gender is underrepresented in their occupation, especially during the critical first weeks of organizational socialization. Integrating role congruity theory with a dynamic work-events perspective, we propose that gender-atypical newcomers experience an intensifying trajectory of perceived negative work events over time, and that this intensifying trajectory undermines their task mastery and heightens their turnover intention. Results from a longitudinal field study applying a repeated-measures design to 673 newcomers across 88 occupations over 12 weeks support these predictions. Newcomers working in gender-atypical occupations experienced a significant increase in negative work events over time, with this effect being significantly stronger for men in female-dominated occupations than for women in male-dominated occupations. Furthermore, steeper negative work event trajectories were associated with lower task mastery and higher turnover intentions. These findings advance dissimilarity research by uncovering the dynamic mechanism through which gender dissimilarity translates into adverse adjustment outcomes and contribute to the anchoring events literature by demonstrating the disproportionate and lasting influence of early negative experiences at the very outset of a professional career.",
+   "url": "https://doi.org/10.1177/01492063261506258",
+   "score": 16
+  },
+  {
+   "doi": "10.1111/irel.70055",
+   "title": "The Reversal of the Gender Gap in Automation: Evidence From the US Labor Market",
+   "authors": "Montserrat Martí, Alejandro Micco, Francisca Pérez",
+   "journal": "Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-23",
+   "abstract": "This paper documents a reversal in the US gender gap in the probability of automation, 1976–2019. Women initially had higher automation probabilities than men, but the gap narrowed and reversed. The aggregate change occurs mainly within sectors, from clerical and retail sales to professional and technical occupations. The reversal is associated with education and occupational work‐hour structure. It is concentrated among newer cohorts: cohort‐specific gaps absorb most of the trend and attenuate as education, work‐hour structure, and social skills are added. These patterns are consistent with broad changes in women's occupational conditions but do not identify their causal mechanisms.",
+   "url": "https://doi.org/10.1111/irel.70055",
+   "score": 16
+  },
+  {
+   "doi": "10.1002/job.70134",
+   "title": "One Meeting That Should Not Be an Email: Manager–Direct Report One‐on‐One Meetings and Employee Engagement",
+   "authors": "Jon Gray, Jonathan Flinchum, Steven Rogelberg, Matthew J. Gerson, Nicholas J. Dilley, Liana Kreamer",
+   "journal": "Journal of Organizational Behavior",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-15",
+   "abstract": "Building and maintaining an engaged workforce is a priority for organizations worldwide. While the antecedents and benefits of an engaged workforce are well documented, organizations continue to struggle to keep employees engaged. These ongoing difficulties point to the need for alternative, practical ways to foster engagement at work. To this end, we examine whether workplace meetings, specifically one‐on‐one (1:1) meetings between managers and direct reports, can foster engagement. Grounded in job demands and resources (JD‐R) theory, self‐determination theory (SDT) and Kahn's engagement theory, we hypothesized that 1:1 meeting quantity and quality promote engagement by satisfying employees' basic psychological needs for autonomy, competence, and relatedness. We tested a moderated mediation model using two time‐separated online surveys ( N = 303). Results indicated that meeting quality, reflected in a managers' task‐ and relations‐oriented behaviors in 1:1 s, was more consistently associated with engagement than meeting quantity. These relationships remained after accounting for managers' use of the same behaviors outside 1:1 meetings, suggesting that 1:1 meetings provide a unique and meaningful context for individualized, synchronous support. Overall, the results identify 1:1 meetings as a practical tool managers can use to promote direct reports' engagement and advance both meeting science and engagement literature.",
+   "url": "https://doi.org/10.1002/job.70134",
+   "score": 16
+  },
+  {
+   "doi": "10.1111/bjir.70084",
+   "title": "AI and Stress",
+   "authors": "Thang Dang, Phuong Huynh",
+   "journal": "British Journal of Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-13",
+   "abstract": "Given the spread of artificial intelligence (AI) tools at work, understanding their health implications is critically important. We use rich survey data from Finland and apply propensity score matching that accounts for observable differences between regular AI users and non‐users to estimate the relationship between reported AI usage at work and workers’ reported stress. Regular AI use is associated with a 4.4 percentage point higher probability of reporting stress, equivalent to a 25.6% increase relative to baseline. Comparing two competing explanations, we find that this pattern is more consistent with heavier work demands than with concerns about job loss: AI use is associated with more unpaid work outside working hours and, less precisely, with intense work absorption, but not with job insecurity. Exploratory subgroup estimates are larger and individually significant for men, non‐supervisors, unionized workers and employees in medium‐sized workplaces, although the differences across subgroups are not statistically significant.",
+   "url": "https://doi.org/10.1111/bjir.70084",
+   "score": 16
+  },
+  {
+   "doi": "10.1002/hrm.70107",
+   "title": "When People Management Backfires: A Qualitative Study of Unintended Consequences of Line Managers' Support for Employees",
+   "authors": "Roos Mulder, Eva Knies, Jasmijn van Harten, Maria Peeters",
+   "journal": "Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-10-29",
+   "abstract": "This article examines how and why well‐intended people management can backfire, resulting in unintended consequences such as reduced well‐being and performance. Although people management—the combination of line managers' implementation of HR practices and their leadership behavior in supporting employees—is generally assumed to result in positive outcomes, emerging evidence suggests that benevolent line manager behavior may have adverse effects. However, insight into the underlying mechanisms through which such backfire occurs remains limited. To address this gap, we utilized a multi‐actor qualitative approach by conducting 55 interviews among line managers and employees in the Dutch hospital sector using the Critical Incident Technique. We identify three mechanisms through which backfire unfolds: (1) constrained communication in the context of policies and regulations, (2) overcompensation in the context of performance pressure, and (3) accountability in the context of conflicting fairness perceptions. Across these mechanisms, we show that backfire emerges not from poor managerial intent but from the interaction between line managers' intentions and behaviors, employees' interpretations, and structural constraints. By conceptualizing backfire as a structurally constrained and interactional process, this study advances people management research beyond dominant explanations focused on implementation quality or outcome trade‐offs, and highlights the importance of context in shaping employee responses.",
+   "url": "https://doi.org/10.1002/hrm.70107",
+   "score": 16
+  },
+  {
+   "doi": "10.1111/bjir.70087",
+   "title": "Knowledge‐Based Industry Sectoral Regimes and Internal Labour Flexibility: The Visibility and Adjustment of Overtime During Systemic Disruption in the United Kingdom",
+   "authors": "Ramin Taghinejad, Ali Intezari, Peyman Akhavan, Adam Pawliczek",
+   "journal": "British Journal of Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-23",
+   "abstract": "Understanding how firms adjust labour input during economic disruptions requires attention not only to employment changes but also to the internal mechanisms through which work is reorganised. Although industrial relations research distinguishes between internal and external labour flexibility, less is known about how industry sectoral regimes are associated with observable differences in internal working‐time adjustment. This study examines whether manufacturing and knowledge‐intensive services (KIS) differ in their reliance on recorded paid overtime as an observable form of internal working‐time adjustment and whether this difference changes during systemic disruption. Using UK regional panel data from 2016 to 2025, we measure overtime dependence (OD) as the ratio of paid overtime hours to total paid hours. Fixed‐effects models with region and year effects examine sectoral differences, whereas dynamic specifications assess persistence in overtime utilisation. The analysis focuses on the 2020–2021 COVID‐19 period, with alternative periods used for robustness analysis. The results show that manufacturing exhibits substantially higher OD than KIS, but this difference narrows significantly during the 2020–2021 systemic disruption period, driven primarily by a sharper contraction in manufacturing OD. Alternative temporal specifications provide additional evidence on the timing and robustness of this change. Lower recorded paid overtime in KIS should not be interpreted as lower labour flexibility, because adjustment may occur through alternative mechanisms not observed in the present data. The study contributes to industrial relations research by conceptualising recorded paid overtime as an observable indicator of one internal working‐time adjustment margin rather than a co",
+   "url": "https://doi.org/10.1111/bjir.70087",
+   "score": 15
+  },
+  {
+   "doi": "10.1002/job.70137",
+   "title": "Multiple Sources, Mixed Signals: How Supervisor and Coworker Undermining (In)congruence Affects Employee Deviance",
+   "authors": "Michael S. Cole, Shannon G. Taylor, Nikolaos Dimotakis, Artemis Boulamatsi, Xin Zhao, Xinxin Lu",
+   "journal": "Journal of Organizational Behavior",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-20",
+   "abstract": "Although studies have shown that employee well‐being and work behavior are affected by incongruent mistreatment over time, from a single perpetrator, and across targets, there is comparatively less research examining the effects of mistreatment incongruence across sources (i.e., multiple perpetrators). This raises novel and important questions about how and why supervisors and coworkers, as two salient sources of potential mistreatment, jointly influence employee well‐being and behavior. Drawing on ambivalence theory, we propose that undermining incongruence across sources—that is, the divergence between the levels of undermining that employees experience from supervisor and coworker referent groups—influences employee well‐being and behavior. We test our predictions with two field studies that employ within‐person and between‐person designs. In Study 1, we demonstrate that the effects of supervisor–coworker undermining incongruence on employee CWB are transmitted by reduced feelings of thriving (or languishing). In Study 2, we constructively replicate and extend these findings by demonstrating that the effects of undermining incongruence on employees' thriving and CWB are driven by felt ambivalence. Implications for theory and research are discussed.",
+   "url": "https://doi.org/10.1002/job.70137",
+   "score": 15
+  },
+  {
+   "doi": "10.1287/mnsc.2025.00714",
+   "title": "From Employer Responsibility to Environmental Irresponsibility: Unintended Impacts of Social Insurance Law on Pollution Emissions",
+   "authors": "Yanan Li, Yu Qin, Wenjun Wang",
+   "journal": "Management Science",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-28",
+   "abstract": "This study investigates the unintended effect of the introduction of the 2011 Social Insurance Law on corporate pollution emissions. Using a difference-in-differences framework, our analysis reveals that enhanced social insurance contributions lead to higher industrial pollution emissions, as measured by chemical oxygen demand and wastewater emissions. The mechanism analysis indicates that the enforcement of the law increases firms’ labor costs and financial distress, motivating them to reduce efforts on end-of-pipe treatment activities and measures taken during the production process, which results in higher pollution emission intensity. Our study highlights the potential conflict between employee protection and corporate environmental goals. Further analysis suggests that stronger environmental monitoring and environmental, social, and governance disclosure requirements can partially mitigate this tradeoff, providing valuable insights for policymakers. This paper was accepted by Caroline Flammer, sustainability. Funding: Y. Li acknowledges research support from the National Natural Science Foundation of China [Grant 72403026]. Y. Qin acknowledges research support from the National Natural Science Foundation of China [Grant 72342031]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00714 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.00714",
+   "score": 15
+  },
+  {
+   "doi": "10.1177/01492063261487366",
+   "title": "“The Minimum Wage Is the Maximum Wage”: How Goal Replacement Perpetuates Means–Ends Decoupling",
+   "authors": "Satwant Dahiya, Christian Busse",
+   "journal": "Journal of Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-10-26",
+   "abstract": "This research examines how organizations contribute to the perpetuation of means–ends decoupling (MED) within issue-based fields organized around societal problems, under conditions of heightened field scrutiny. In such settings, organizations often profess commitment to field goals and visibly comply with institutionally prescribed practices to satisfy monitoring, reporting, and public evaluation requirements. However, many adopted goals remain underachieved, raising questions about how compliance without progress endures and how claims of commitment remain credible under transparency regimes intended to spur substantive goal pursuit. Our data came from 75 interviews with 68 brands, suppliers, and third-party organizations pursuing worker well-being in global fashion supply chains. We unveil auditability-based goal replacement as an organizational-level mechanism through which actors rhetorically foreground compliance as public evidence of commitment while narrowing internal goal pursuit to auditable thresholds that serve their core goals, thereby allowing shortfalls to persist. Self-silencing about this substitution and the instrumentalizing of shortfalls close the configuration into a self-reinforcing loop. The study advances MED scholarship by (i) showing how organizations leverage field conditions and appropriate the existing scrutiny infrastructures to advance their core goals while reproducing the means–ends gap, (ii) problematizing the authenticity of commitment claims, and (iii) explaining how goal-ineffective compliance prevails as a credible substitute for adopted goals. It also extends research on organizational responses to institutional complexity and calls for greater attention to institutional impact—that is, the realized advancement of the societal aim ",
+   "url": "https://doi.org/10.1177/01492063261487366",
+   "score": 15
+  },
+  {
+   "doi": "10.1080/09585192.2026.2747218",
+   "title": "Financial stress: a multi-level stakeholder perspective on turnover intentions, job mobility, and retention",
+   "authors": "David Brougham, Jarrod Haar",
+   "journal": "International Journal of Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-10-19",
+   "abstract": "",
+   "url": "https://doi.org/10.1080/09585192.2026.2747218",
+   "score": 15
+  },
+  {
+   "doi": "10.1177/00197939261491892",
+   "title": "From Formal Rights to Capabilities: Employee Voice and Well-being under Right-to-Disconnect Legislation",
+   "authors": "Cherise Regier",
+   "journal": "ILR Review",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-18",
+   "abstract": "The expansion of digitally mediated work has intensified concerns about employee availability and working time, particularly in contexts where workers have limited capacity to shape their working conditions. In response, several European countries have introduced right-to-disconnect (R2D) legislation to formally recognize employees’ right to disengage from work-related digital communications outside working hours. Rather than functioning as a prescriptive and uniformly enforced statutory right, R2D legislation often relies on workplace interpretation, negotiation, and implementation. This institutional openness provides a useful opportunity to examine how employee voice operates under conditions of digital connectivity, conceptualizing voice as a capability that enables workers to translate formal rights into meaningful control over their time. Using a difference-in-differences design and focusing on European workers in teleworkable occupations with high exposure to R2D provisions, the analysis shows that well-being improvements following the introduction of R2D legislation are concentrated among workers with greater employee voice.",
+   "url": "https://doi.org/10.1177/00197939261491892",
+   "score": 15
+  },
+  {
+   "doi": "10.1093/ej/ueag130",
+   "title": "Immigration and the Slope of the Labour Demand Curve: The Role of Firm Heterogeneity in a Model of Regional Labour Markets",
+   "authors": "Andrea Ariu, Tobias Müuller, Tuan Nguyen",
+   "journal": "Economic Journal",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-15",
+   "abstract": "In this paper, we provide new explanations for the puzzling findings that migrants do not decrease natives’ wages and that skilled immigration can increase them. We develop a model with regional labour markets and heterogeneous firms in which workers of different skill levels are imperfect substitutes, but for a given skill level, natives and migrants are perfect substitutes within a firm. In this setting, a skilled labour supply shock due to immigration induces skill-intensive firms to expand. These across-firm reallocations reduce the within-firm substitution between skilled and unskilled workers, thus limiting relative wage adjustments. When this mechanism is coupled with human capital externalities that are skill-neutral at the firm level but skill-biased on aggregate, the same skilled immigration shock can increase absolute and relative skilled wages. These two mechanisms are quantitatively important: the negative impact of immigration on natives’ wages is reduced by at least one-third when the across-firm reallocation mechanism is at work, and human-capital externalities can revert the sign of this relation.",
+   "url": "https://doi.org/10.1093/ej/ueag130",
+   "score": 15
+  },
+  {
+   "doi": "10.1177/00197939261506641",
+   "title": "Grounding Global Labor Governance in National Industrial Relations: The ACT Initiative and Collective Bargaining in Cambodia",
+   "authors": "Michael Gillan, Michele Ford",
+   "journal": "ILR Review",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-12",
+   "abstract": "This article examines how Action, Collaboration, Transformation (ACT), a global labor–business initiative promoting collective bargaining and living wages in garment supply chains, has played out in Cambodia. Drawing on documentary sources and multi-year interviews, it employs process tracing to account for ACT’s trajectory through three distinct phases: consultation and negotiation, impasse and reassessment, and reactivation. Initially focused on industry-wide collective bargaining, ACT moderated its ambitions in the face of suppliers suspicious of brands’ commitments and a government determined to preserve its own wage-setting authority. The initiative achieved qualified success through factory-level collective bargaining agreements, but only after adaptation to national actors’ preferences. Based on this analysis, the authors argue that its trajectory was shaped by three factors: the configuration of power among national actors, the credibility of brand-backed commitments, and the institutional fit between the initiative’s design and the existing national architecture. These findings point to the contingency of co-governance initiatives targeting national institutions, and to their need to be grounded in local industrial relations contexts.",
+   "url": "https://doi.org/10.1177/00197939261506641",
+   "score": 14
+  },
+  {
+   "doi": "10.1177/01492063261505776",
+   "title": "Organizational-Level Occupational Health Interventions: A Systematic Review Using the Content-Context-Process-Outcome Framework",
+   "authors": "Lixin Jiang, Xiaohong (Violet) Xu, Michael Ford, Maree Roche, Niamh Harrop",
+   "journal": "Journal of Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-09",
+   "abstract": "Organizational-level occupational health interventions (OOHIs) aim to reduce or eliminate work stressors. Existing reviews of OOHIs have three key limitations: They focus primarily on outcome evaluation without considering implementation processes, precluding distinctions between theory failure and implementation failure; they narrowly examine either OOHIs targeting a single work stressor or aggregated interventions targeting different stressors; and they assess whether OOHIs are effective without examining the underlying mechanisms and boundary conditions. To address these issues, we conduct a systematic review of OOHIs targeting the 10 common work stressors (e.g., workload). Guided by resource-based theories and the Content-Context-Process-Outcome framework, our review examines not only whether OOHIs are effective, but also why and when they work. Synthesizing findings from 291 articles spanning 60 years, we confirm that OOHIs are generally effective in improving health and well-being. Regarding why OOHIs work, perceived improvements in directly targeted working conditions function as targeted mediators, whereas improvements in social support, group cohesion, and organizational health climate emerge as preliminary non-targeted mediators. Regarding when OOHIs work, we examine intervention content (proxied by the number of intervention activities), context (pre-intervention job demands and resources), and process (participant-level implementation and implementation fidelity), as well as employee readiness for change (pre-intervention personal resources and family demands) as boundary conditions. Our findings demonstrate that evaluating OOHI effectiveness requires attention to intervention content, context, process, and outcomes. Finally, we redefine OOHIs by highlightin",
+   "url": "https://doi.org/10.1177/01492063261505776",
+   "score": 14
+  },
+  {
+   "doi": "10.1037/apl0001450.supp",
+   "title": "Supplemental Material for Brittle Cohesion: When the Retention Benefits of Relationship-Oriented Human Resource Practices Become Fragile Under Compositional Disruption",
+   "authors": "",
+   "journal": "Journal of Applied Psychology",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-07",
+   "abstract": "",
+   "url": "https://doi.org/10.1037/apl0001450.supp",
+   "score": 14
+  },
+  {
+   "doi": "10.1002/hrm.70113",
+   "title": "Beyond One‐Size‐Fits‐All: A Configural Approach to Quiet Quitting in Organizations",
+   "authors": "Russell A. Matthews, Marilyn V. Whitman, Michael T. Ford, Jiani Fan, Jenny W. Pyle",
+   "journal": "Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-03",
+   "abstract": "Since emerging during the Great Resignation, quiet quitting has become a prominent topic in both organizational practice and human resource management research. Yet, despite sustained media coverage and growing scholarly interest, efforts to conceptualize and operationalize quiet quitting in ways that meaningfully inform HRM understanding and practice have lagged. The concept's rapid diffusion has outpaced efforts to develop a coherent conceptualization, resulting in definitions that are vague, inconsistent, and sometimes contradictory. We address this ambiguity by reconceptualizing quiet quitting as a configural phenomenon comprising multiple interrelated attributes that combine in different ways across employees. Across three studies, we identify the core attributes underlying quiet quitting, develop and validate measures aligned with this reconceptualization, and demonstrate, using latent profile analysis, that employees cluster into five distinct configurations: strategic, tipping point, and indifferent quiet quitters alongside idealized and exiting contributor profiles. We replicate this profile structure in an independent sample, show that the profiles differ systematically in their antecedents and outcomes, and discuss how, across different study contexts, populations with different underlying characteristics are likely to demonstrate different relative proportions of the five identified profiles. In shifting the conceptualization of quiet quitting from a single construct to a person‐centered configuration of attributes, we provide a strong theoretical foundation for future HRM research and offer practitioners a more precise framework for diagnosing and responding to different forms of quiet quitting.",
+   "url": "https://doi.org/10.1002/hrm.70113",
+   "score": 14
+  },
+  {
+   "doi": "10.1016/j.labeco.2026.102983",
+   "title": "The H-1B wage gap, visa fees, and employer demand",
+   "authors": "George J. Borjas",
+   "journal": "Labour Economics",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.labeco.2026.102983",
+   "score": 14
+  },
+  {
+   "doi": "10.1287/mnsc.2025.01346",
+   "title": "Optimal Incentive Design for Decentralized Dynamic Matching Markets",
+   "authors": "Chen Chen, Pengyu Qian, Jingwei Zhang",
+   "journal": "Management Science",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-23",
+   "abstract": "In decentralized dynamic matching markets, agents can benefit from sharing resources, but they will collaborate only if properly incentivized. Motivated by applications such as multihospital kidney exchanges and job-hunting markets, this paper proposes novel monetary and nonmonetary mechanisms to incentivize collaboration in such decentralized dynamic markets. We study a model in which multiple self-interested agents manage local multiway dynamic matching problems. Jobs of different types arrive stochastically at each agent, expire after a limited time, and yield rewards when matched. An agent’s job backlog and actions are the agent’s private information, and each agent aims to maximize its long-run average matching reward. We design simple mechanisms that incentivize agents to submit all jobs upon arrival, thereby enabling centralized matching. Our first mechanism, the marginal-value (MV) mechanism, reimburses agents based on the MV of their submitted jobs. This can be implemented in a nonmonetary way by randomly selecting an agent (with a specified probability) to perform a match and collect the associated matching reward. We show that under the MV mechanism, full job submission constitutes an approximate Nash equilibrium—that is, the gain from unilateral deviation vanishes as the number of agents grows. To further eliminate incentives for deviation, we propose a refined mechanism, the MV-plus-credit (MVC) mechanism, and show that, when the number of agents exceeds a constant threshold, full job submission constitutes a stronger oblivious equilibrium. Numerical experiments based on kidney exchange data demonstrate that the gains from deviation under our mechanisms are small even in moderately sized markets. This paper was accepted by Peng Sun, optimization and decisio",
+   "url": "https://doi.org/10.1287/mnsc.2025.01346",
+   "score": 14
+  },
+  {
+   "doi": "10.1093/qje/qjag059",
+   "title": "Earnings Instability",
+   "authors": "Peter Ganong, Pascal Noel, Christina Patterson, Joseph Vavra, Alexander Weinberg",
+   "journal": "Quarterly Journal of Economics",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-17",
+   "abstract": "This paper uses high-frequency administrative data to show that most U.S. workers experience substantial month-to-month fluctuations in pay, even within ongoing employment relationships. Monthly earnings instability is pervasive but is masked in annual data. Moreover, this instability is unequally distributed: lower-income, hourly workers face more instability than higher-income, salaried workers. Firm-driven fluctuations in hours account for a large share of this instability. Monthly earnings instability, in turn, increases spending volatility and job separations. Short-term earnings risk is therefore a significant feature of the labor market and falls disproportionately on the most financially fragile workers.",
+   "url": "https://doi.org/10.1093/qje/qjag059",
+   "score": 14
+  },
+  {
+   "doi": "10.1111/irel.70054",
+   "title": "Who Benefits From Robots? Gender and Technology on the Shop Floor",
+   "authors": "Ines Wagner, Virginia Doellgast",
+   "journal": "Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-15",
+   "abstract": "The introduction of robots has produced uneven benefits for workers with different skills, occupations, and genders. We examine a qualitative case study of a Norwegian auto‐supply plant to ask why gender inequalities often persist on the shop floor, even in a gender‐progressive institutional context. The introduction of CNC machines in the plant made machining more like the female‐dominated assembly line in skill and strength demands, yet machining remained male‐dominated, with higher pay and greater investment in automation compared to the assembly line. The authors argue that persistent assumptions about economic value and gendered institutions and practices explain these unequal outcomes.",
+   "url": "https://doi.org/10.1111/irel.70054",
+   "score": 14
+  },
+  {
+   "doi": "10.1111/bjir.70085",
+   "title": "‘The More We Could Be Involved in Stuff, the More Effective It'd Be’: The Need for More Employer Involvement in Active Labour Market Policy",
+   "authors": "Katy Jones, Sharlene Farrugia",
+   "journal": "British Journal of Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-13",
+   "abstract": "While internationally, interest has grown in employer engagement with active labour market policy (ALMP), their involvement in policy development has been limited—especially in liberal market economies, which lack the institutional frameworks and traditions of social partnership observed elsewhere. Applying a social dialogue lens to interviews with 124 employers, policymakers and other social actors in the UK context, we consider its potential expressive and instrumental functions, and the extent to which facilitating conditions exist to enable it. As in‐work poverty and poor job quality present key intractable challenges for policymakers at national and local levels, we present a revival in social dialogue in ALM policymaking as a critical factor for preventing institutional failure and unlocking innovative policy solutions, especially where supporting people to access and progress in ‘good work’ is a policy priority.",
+   "url": "https://doi.org/10.1111/bjir.70085",
+   "score": 14
+  },
+  {
+   "doi": "10.3368/jhr.1123-13256r2",
+   "title": "Peer Effects in Labor Market Training",
+   "authors": "Ulrike Unterhofer, Mario Bernasconi",
+   "journal": "Journal of Human Resources",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-09",
+   "abstract": "",
+   "url": "https://doi.org/10.3368/jhr.1123-13256r2",
+   "score": 14
+  },
+  {
+   "doi": "10.1257/pol.20240813",
+   "title": "Impacts of Corporate Tax Cuts on Firms and Workers: Evidence from Small Businesses",
+   "authors": "Yige Duan, Terry S. Moon",
+   "journal": "AEJ: Economic Policy",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-01",
+   "abstract": "This paper assesses the effects of corporate tax cuts on small firms and their workers. Following a reform in Quebec, Canada, firms receiving tax cuts expand and their workers’ earnings increase compared to workers and firms without tax cuts. We estimate that overall workers bear 35 percent of the tax burden, with larger incidence falling on those with ownership in the companies they work at, through increased profits. Additionally, workers across each tercile of the within-firm earnings distribution benefit from tax cuts, possibly because fair-wage concerns matter when after-tax profits rise due to close interactions among workers in small corporate environments. (JEL D22, H22, H25, J31, L25)",
+   "url": "https://doi.org/10.1257/pol.20240813",
+   "score": 14
+  },
+  {
+   "doi": "10.1177/01492063261501921",
+   "title": "When Public Identity Expression Prompts Premature Identity Completion: Self-Reflective Job Titles, Race, and Leadership Emergence",
+   "authors": "Tyree D. Mitchell, Bryan P. Acton, Patrick Coyle, G. James Lemoine",
+   "journal": "Journal of Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-09",
+   "abstract": "Employees increasingly use self-reflective job titles to express personalized views of their roles, typically in ways that enhance their legitimacy and influence. Previous research suggests that expressing self-reflective titles leads to positive psychological outcomes at work; however, we propose that expressing self-reflective titles negatively impacts behavioral outcomes, which carry important implications for leadership emergence in work teams. Drawing on self-completion theory, we theorize that publicly expressing self-reflective titles to team members serves as a substitute for performing behaviors that positively contribute to team interactions (i.e., interpersonal teamwork behavior), ultimately decreasing their informal leadership emergence. To explain how to mitigate the negative behavioral effects of self-reflective title expression, we draw on self-categorization theory and theorize that expressing self-reflective titles to more racially similar members increases the enactment of interpersonal teamwork behavior and members’ leadership emergence. We first tested our model using an experiment with adult workers interacting with AI-powered teammates (Study 1) and an experiment in an assessment center context (Study 2). Results from Studies 1 and 2 revealed divergent findings, so we conducted an additional study using data from MBA students (Study 3) to seed a generative agent-based simulation that examined the conditions under which the predicted racial similarity pattern emerged, further refining our theoretical account of the previous findings. Together, our findings offer a context-sensitive perspective on self-reflective titles and highlight how the social environment greatly influences when it is more or less beneficial to express self-reflective job titles",
+   "url": "https://doi.org/10.1177/01492063261501921",
+   "score": 13
+  },
+  {
+   "doi": "10.1287/orsc.2024.19962",
+   "title": "How Experiential Variety Fuels Coactive Vicarious Learning: An RCT with Across-Unit Practice Exchanges Among Kitchen Planning Employees",
+   "authors": "Fabian J. Sting, Matthias Heinz, Johannes Schleef, Maik Schlickel",
+   "journal": "Organization Science",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-08",
+   "abstract": "We conduct a randomized controlled trial (RCT) at a large kitchen manufacturer to examine how formally implemented across-unit coactive vicarious learning (CVL) affects individual performance. The firm organizes 283 knowledge workers into 29 units to plan customized kitchens, a complex and error-prone task requiring situated judgment. Randomly selected workers participated in recurring practice exchanges with peers from other units, discussing solution practices for addressing planning problems. The intervention reduced worker-attributable customer complaints by 21%, corresponding to estimated annual profit gains of about half a million euros. The effect is positively moderated by interpersonal experiential variety among practice exchange peers. Qualitative evidence suggests one explanation for this moderation: problems that are routine in one unit may constitute edge cases in another, exposing workers to nonredundant problem-practice combinations. Additional analyses consistent with the proposed CVL process indicate that effects are stronger when worker discussion is more extensive and are more pronounced for kitchen components mentioned more often in the practice exchanges. The study provides causal evidence that formally implemented CVL can extend vicarious learning across unit boundaries and that even modest interpersonal experiential variety can strengthen its performance benefits.",
+   "url": "https://doi.org/10.1287/orsc.2024.19962",
+   "score": 13
+  },
+  {
+   "doi": "10.1111/bjir.70086",
+   "title": "When Different Voices Come Together: A Person‐Centred Approach to Employee Voice",
+   "authors": "Heeeun Jang, Ariel Avgar, Michael Barry, Paula Mowbray, Adrian Wilkinson",
+   "journal": "British Journal of Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-03",
+   "abstract": "Employee voice research has evolved within multiple research streams that offer different perspectives on whose interests—organisational, worker or stakeholder—voice seeks to advance. Although each perspective captures an important dimension of voice, they have largely been examined in isolation. Thus, existing research provides limited understanding of voice as it occurs in practice, where workers may speak up simultaneously for any or all of the respective interests. This study develops an integrative framework that conceptualises voice according to whose interests it seeks to advance, bringing together organisational, workers’ interests and patient‐care voice. Using a person‐centred approach and latent profile analysis, we identified six qualitatively different voice profiles that vary in both intensity and dominant voice orientation. These configurations were differentially associated with job attitudes (job satisfaction and turnover intention) and performance (perceived quality of care). A balanced combination of workers’ interests and patient‐care voice was associated with more positive job attitudes, whereas superior care quality was most evident among profiles characterised by strong patient‐care voice. Overall, the findings demonstrate the value of moving beyond single‐lens conceptualisations of voice, and highlight the importance of understanding how voice simultaneously advances multiple interests.",
+   "url": "https://doi.org/10.1111/bjir.70086",
+   "score": 13
+  },
+  {
+   "doi": "10.1002/smj.70145",
+   "title": "If you build it, they will come: How clinical trial platforms shape African science",
+   "authors": "Caroline Fry, Michael Blomfield",
+   "journal": "Strategic Management Journal",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-03",
+   "abstract": "Research Summary This paper investigates how collaborative research platforms connect African scientists with the knowledge, skills, and resources needed to address grand challenges in global health and shape their career trajectories. We analyze career histories to examine who participates in these platforms and how engagement shapes research careers. We find that participation accelerates scientists' clinical research, with junior scientists most impacted. We examine several channels through which participation may generate benefits and highlight knowledge and skills accumulation as a key mechanism, alongside increased networks and visibility. Our findings suggest that mission‐oriented global research platforms can build scientific capacity in low‐ and middle‐income countries. Designing participation opportunities that facilitate knowledge, skills, networks, and visibility may accelerate local scientists' capacity to address global health challenges and strengthen research careers. Managerial Summary Many efforts to solve major global health challenges, such as developing new drugs and vaccines for diseases like HIV/AIDS, tuberculosis, and malaria, seek to connect the globally‐distributed scientists who have the requisite knowledge, skills and resources to make progress. We examine how collaborative platforms that facilitate these connections can accelerate progress in global health by catalyzing changes in individual scientists’ research trajectories. We analyze the career histories of African scientists participating in a platform that sought to accelerate clinical trials of new treatments for high burden diseases. We show how platform participation shifts the direction of scientists’ research towards more clinically relevant studies, especially among more junior sc",
+   "url": "https://doi.org/10.1002/smj.70145",
+   "score": 13
+  },
+  {
+   "doi": "10.1093/restud/rdag132",
+   "title": "The Labor Demand and Labor Supply Channels of Monetary Policy",
+   "authors": "Sebastian Graves, Christopher Huckfeldt, Eric T Swanson",
+   "journal": "Review of Economic Studies",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-25",
+   "abstract": "Monetary policy is typically understood to affect employment through labor demand, with the role of labor supply receiving less consideration. We estimate the response of labor market flows to high-frequency changes in interest rates around FOMC announcements and Fed Chair speeches, and find that a contractionary monetary policy shock leads to a significant increase in labor supply: workers reduce the rate at which they quit jobs to nonemployment, and non-employed individuals increase their job-seeking behavior. These effects are quantitatively important: holding supply-driven labor market flows constant, the decline in employment from a contractionary monetary policy shock would be twice as large. To interpret our findings, we estimate a heterogeneous agent model with frictional labor markets and an active extensive margin of labor supply. The model rationalizes existing estimates of modest labor supply responses to idiosyncratic transfers with our new evidence of a large labor supply response to an aggregate shock.",
+   "url": "https://doi.org/10.1093/restud/rdag132",
+   "score": 13
+  },
+  {
+   "doi": "10.1086/744978",
+   "title": "The Search for Parental Leave and the Early-Career Gender Wage Gap",
+   "authors": "Ilaria D'Angelis",
+   "journal": "Journal of Labor Economics",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-16",
+   "abstract": "",
+   "url": "https://doi.org/10.1086/744978",
+   "score": 13
+  },
+  {
+   "doi": "10.1177/00197939261498019",
+   "title": "Automation and Income Inequality in Europe",
+   "authors": "Karina Doorley, Jan Gromadzki, Piotr Lewandowski, Dora Tuda, Philippe Van Kerm",
+   "journal": "ILR Review",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-10",
+   "abstract": "This article examines the impact of industrial robot adoption on household income inequality in 14 European countries between 2006 and 2018. Automation reduced relative wages, employment, and market incomes of more exposed demographic groups. However, feeding these automation-induced wage and employment shocks into the EUROMOD microsimulation model shows that their effect on inequality in disposable household income was small. Tax-benefit systems, particularly transfers, largely absorbed the disequalizing labor income shocks caused by automation. Household labor income diversification cushioned the automation-induced labor income shocks, but played a limited role for inequality.",
+   "url": "https://doi.org/10.1177/00197939261498019",
+   "score": 13
+  },
+  {
+   "doi": "10.1162/rest.a.1875",
+   "title": "Blended Finance and Female Entrepreneurship",
+   "authors": "Halil İbrahim Aydın, Çağatay Bircan, Ralph De Haas",
+   "journal": "Review of Economics and Statistics",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-16",
+   "abstract": "We study the real and allocative consequences of relaxing gender-specific credit constraints by analyzing a blended finance program designed to expand bank lending to female entrepreneurs in Turkey. Merging credit registry, tax, and matched employer-employee data, we find participating banks raised their credit share to women by over 18%, spanning repeat, poached, and first-time borrowers. Beneficiary firms invest more, grow employment, sales, and profits, diversify their networks, and exit less. Treated banks also expand lending to male entrepreneurs, though the increase is smaller and disproportionately directed toward higher-productivity firms, suggesting reallocation rather than crowding out. District-level effects are absent, reecting the program’s modest scale.",
+   "url": "https://doi.org/10.1162/rest.a.1875",
+   "score": 13
+  },
+  {
+   "doi": "10.1111/irel.70059",
+   "title": "Gender Digitalization Fear Gap: The Role of Institutions, Occupational Segregation, and Skill Use in Gendered Perceptions of Job Displacement Risk",
+   "authors": "Gokce Basbug",
+   "journal": "Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-02",
+   "abstract": "Women are more likely to hold jobs vulnerable to digitalization, yet they report less perceived risk of job loss than men. We explore the sources of this gender digitalization fear gap by investigating three mechanisms: the role of national institutions, occupational segregation by gender, and gender differences in skill use. Using European data, we show that 7% of the variance in perceived risk is attributable to between‐country differences, while occupational segregation explains 25% of within‐country variation. We further show that the substantial gender gap in within‐occupation skill use largely accounts for gendered perceptions of displacement risk.",
+   "url": "https://doi.org/10.1111/irel.70059",
+   "score": 12
+  },
+  {
+   "doi": "10.1002/smj.70146",
+   "title": "The image makers: Demand‐led standardization for ecosystem alignment and innovation",
+   "authors": "Najoung Lim, Ram Ranganathan, Rajshree Agarwal",
+   "journal": "Strategic Management Journal",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-02",
+   "abstract": "Research Summary Ecosystem alignment—coordination of interdependent actors and technologies into a coherent system—is critical to industry emergence and growth. Research largely explains alignment as supply‐led, with influential firms possessing both incentives and capabilities to coordinate. We examine how alignment originates downstream when users have strong incentive to coordinate but suppliers control essential implementation capabilities. Using historical data on the DICOM medical imaging standard, we develop a demand‐led process model. Users collectivize unmet needs, institutionalize influence through hybrid governance, and support diffusion, while vendors contribute technical expertise and implementation capabilities. This process transforms fragmented value chains into an integrated ecosystem and enables new complementor categories. Our study shows how demand‐led standardization integrates distributed knowledge and capabilities to enable ecosystem alignment, innovation, and industry evolution. Managerial Summary Ecosystem coordination need not begin with a dominant technology firm. Sophisticated users and their organizations can initiate alignment around shared needs that suppliers have weak incentives to address. Users must organize collectively, gain formal influence in shared governance, and work with suppliers to translate application needs into implementable standards. Regulators can encourage participation without directing technical design. Scaling the ecosystem requires education, implementation support, and purchasing requirements that make conformance commercially consequential. In the DICOM medical imaging case, professional societies supported adoption and continued extension of the standard, while hospitals reinforced vendor conformance through pro",
+   "url": "https://doi.org/10.1002/smj.70146",
+   "score": 12
+  },
+  {
+   "doi": "10.1016/j.labeco.2026.102981",
+   "title": "How demand for new skills affects wage inequality: The case of software programmers",
+   "authors": "Gustavo De Souza, Jacob Herbstman, Jack Mannion",
+   "journal": "Labour Economics",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.labeco.2026.102981",
+   "score": 12
+  },
+  {
+   "doi": "10.1016/j.labeco.2026.102976",
+   "title": "Online job posts contain very little wage information",
+   "authors": "Honey Batra, Amanda Michaud, Simon Mongey",
+   "journal": "Labour Economics",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.labeco.2026.102976",
+   "score": 12
+  },
+  {
+   "doi": "10.1287/mnsc.2024.04384",
+   "title": "Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform",
+   "authors": "Fei Teng, Tristan L. Botelho, K. Sudhir",
+   "journal": "Management Science",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-30",
+   "abstract": "This paper investigates whether rating systems generate discriminatory spillovers and act as “discrimination amplifiers.” When platforms display aggregated customer ratings, these “quality metrics” also serve as anchors for future evaluations. Because they embed ratings from biased customers, displayed averages memorialize past discrimination, transmitting it to otherwise unbiased customers and amplifying bias among discriminatory ones. We formalize this mechanism using a stylized analytical model and test it with data from an online labor platform. Allowing for unobserved heterogeneity, we identify three customer segments: a neutral segment and two biased segments: one that cancels more minority-accepted jobs and another that both cancels more and rates minorities lower. All segments are impacted strongly by displayed ratings. Customer discrimination generates a rating gap of 36.1% and an estimated earnings gap via job loss of 5.2% between minority and majority workers. Notably, the unbiased segment produces discriminatory outcomes through spillovers. Adjusting displayed ratings reduces the gaps by mitigating the spillovers to the unbiased segment and amplification of the biased segments, but aggregate rating and earnings disparities persist because biased segments constitute a large share of the market. This paper was accepted by Raphael Thomadsen, marketing. Funding: This research is supported by the National University of Singapore [Start up Grant WBS A-0010198-00-00]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the authors and do not reflect the views of the Ministry of Education, Singapore. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04384 .",
+   "url": "https://doi.org/10.1287/mnsc.2024.04384",
+   "score": 12
+  },
+  {
+   "doi": "10.1111/joie.70054",
+   "title": "Diversity Versus Equity in Government Contracting",
+   "authors": "Benjamin V. Rosa",
+   "journal": "Journal of Industrial Economics",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-24",
+   "abstract": "Many governments aim to achieve equity in contracting—meaning that all firms, especially those considered disadvantaged, have an equal opportunity to compete. The same governments often measure success by the diversity in awards, determined by how frequently any disadvantaged firm wins. By extending a statistical discrimination model to a contracting setting, I show that buyers can treat ex ante similar disadvantaged firms differently, suggesting that award diversity may not translate into equitable opportunity for all disadvantaged firms. The model generates distinctive, strategic incentives between firms and highlights various challenges to achieving equity in contracting.",
+   "url": "https://doi.org/10.1111/joie.70054",
+   "score": 12
+  },
+  {
+   "doi": "10.1002/hrm.70112",
+   "title": "Confident and Well‐Connected: The Interplay of Line Managers' HR Self‐Efficacy, Brokerage, and HRM Implementation",
+   "authors": "Budy Purnawanto, Huadong Yang, Salma Raheem, Julia Brennecke",
+   "journal": "Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-24",
+   "abstract": "HRM implementation, defined as line managers' execution of core HRM tasks, has been identified as a key challenge in realizing the competitive advantages associated with HRM. Integrating social cognitive and social network theories, we investigate the joint effect of line managers' HR self‐efficacy (i.e., their confidence in their ability to effectively perform HRM‐related tasks) and their positions as brokers (i.e., their role as intermediaries between otherwise disconnected contacts) in HR advice networks on HRM implementation and establish a link to team performance. Multilevel analyses were conducted using multisource survey data from 88 line managers, their 325 subordinates, and 69 of the line managers' direct superiors across six Indonesian firms. The findings reveal an inverted U‐shaped relationship between self‐efficacy and HRM implementation, with medium levels of self‐efficacy linked to more effective HRM implementation than either low or high levels. Moreover, line managers' positions as HR information brokers moderate the inverted U‐shaped relationship: The curve remains steeper at low levels of brokerage, but becomes shallower at high levels. Finally, HRM implementation mediates the joint effect of self‐efficacy and HR information brokerage on team performance. Taken together, these findings challenge the assumption of a linear relationship between HR self‐efficacy and HRM implementation, enrich understanding of the social foundations of line managers' HRM implementation, and contribute to broader discussions on the enablers and effects of HRM implementation.",
+   "url": "https://doi.org/10.1002/hrm.70112",
+   "score": 12
+  },
+  {
+   "doi": "10.1287/msom.2026.0230",
+   "title": "On the (In)Efficiency of Sustainability-Linked Loans",
+   "authors": "Vernon Hsu, Guoming Lai, Guitian Liang, Yang Li",
+   "journal": "Manufacturing & Service Operations Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "insider",
+   "date": "2026-11-19",
+   "abstract": "Problem definition: Sustainability-linked loans (SLLs) are designed to reward firms with cheaper financing when sustainability performance targets (SPTs) are met. Yet empirical evidence shows no meaningful interest rate reductions, mixed sustainability outcomes, and participation concentrated among firms with low ESG risk. Regulators have criticized weak financial incentives and questioned whether targets are sufficiently ambitious. If SLLs neither lower borrowing costs nor reliably improve sustainability, how do they actually operate, what limits their effectiveness, and how should they be designed to achieve efficient sustainability while remaining viable in competitive credit markets? Methodology/results: We develop a production–financing model in which sustainability investments increase consumer willingness to pay but must be financed under credit-risk premiums. We show that standard SLLs function through coercive enforcement rather than discounted capital: banks set ambitious SPTs backed by penalty rates that redirect all borrower surplus toward sustainability without lowering borrowing costs. This mechanism explains the absence of rate reductions and the increase in loan sizes. However, it creates a viability concern. When firms can access ordinary loans that preserve positive profit, they choose not to participate in SLLs. The sustainability advantage of standard SLLs thus collapses under competition—rationalizing selective adoption and limited impact. Government subsidies can restore participation but introduce calibration risk because subsidies and SPTs are determined separately. We propose refined SLLs that integrate enforcement with financing-friction mitigation via target-contingent rebates. Refined SLLs implement the highest sustainability level supported ",
+   "url": "https://doi.org/10.1287/msom.2026.0230",
+   "score": 12
+  },
+  {
+   "doi": "10.1093/restud/rdag122",
+   "title": "Meritocracy and Homophily in Collegial Organizations",
+   "authors": "Paul-Henri Moisson, Jean Tirole",
+   "journal": "Review of Economic Studies",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-17",
+   "abstract": "In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyse the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favouritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
+   "url": "https://doi.org/10.1093/restud/rdag122",
+   "score": 12
+  },
+  {
+   "doi": "10.1002/hrm.70110",
+   "title": "Who Will be Assigned Unreasonable Tasks by Supervisors: A Conjoint Survey Experiment",
+   "authors": "Haien Ding, Bård Kuvaas",
+   "journal": "Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-13",
+   "abstract": "Supervisors sometimes assign employees tasks that employees may perceive as unreasonable because they fall outside their formal job duties. Prior research has mostly focused on the negative effects of unreasonable tasks on employee outcomes, without examining the fundamental question of who is more likely to be assigned such tasks by their supervisors. To answer this question, we examined three distinct logics underlying the assignment of unreasonable tasks based on employee attributes (i.e., age, gender, task performance, helping behavior, recent workload, and relationship closeness): stereotype‐driven logic, efficiency‐driven logic, and exchange‐driven logic. In a fully randomized conjoint survey experiment, we asked 464 supervisors to allocate an unreasonable task based on evaluations of 4640 hypothetical employee profiles, with profiles varying randomly on six employee attributes. Results show that supervisors are more likely to assign unreasonable tasks to younger employees who perform better on tasks, exhibit more helping behavior, currently have lighter workloads, and maintain closer relationships with their supervisor. The relatively stronger effects of employees' recent workload, task performance, and helping behavior suggest that the efficiency‐driven logic plays the most influential role in shaping supervisors' unreasonable task assignments. We discuss the theoretical, methodological, and practical implications of our findings.",
+   "url": "https://doi.org/10.1002/hrm.70110",
+   "score": 12
+  },
+  {
+   "doi": "10.1257/pol.20250324",
+   "title": "On-Demand Assistance: Experimental Evidence from Indonesia",
+   "authors": "Rema Hanna, Benjamin A. Olken, Sudarno Sumarto, Achmad Maulana, Vivi Alatas, Elan Satriawan",
+   "journal": "AEJ: Economic Policy",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-01",
+   "abstract": "Given labor informality in developing countries, addressing employment shocks is challenging. We study Indonesia’s new approach for on-demand online applications for temporary cash assistance and online job training. Through 20 lotteries over two years, 11 million beneficiaries were selected. In nationwide representative surveys matched with administrative data, most beneficiaries report not receiving the assistance, with no detectable impact on employment or consumption. In contrast, survey data from applicants with working phones reveal high reported take-up and higher incomes. The results suggest that, while flexible, on-demand assistance has potential, design features that allow for flexibility could hinder receipt and, thus, impact. (JEL E21, E24, I38, J24, J46, O15)",
+   "url": "https://doi.org/10.1257/pol.20250324",
+   "score": 12
+  },
+  {
+   "doi": "10.1287/mnsc.2025.02928",
+   "title": "Corporate Pension Risk-Taking in a Low Interest Rate Environment",
+   "authors": "Vasso Ioannidou, Roberto Pinto, Zexi Wang",
+   "journal": "Management Science",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-26",
+   "abstract": "We examine how funding deficit pressures shape the risk-taking of U.S. corporate defined-benefit pension plans and how targeted regulatory relief can mitigate these incentives. Using the 2012 Moving Ahead for Progress in the 21st Century Act reform, which temporarily eased funding pressure by revising discount rate calculations, we show that plans receiving greater relief significantly reduced their equity allocations and shifted toward safer assets. This derisking was most pronounced among active plans and those sponsored by more financially constrained firms. Our findings demonstrate that targeted regulatory relief can curb risk-taking incentives even without altering underlying economic conditions or financial reporting standards and shed light on the likely (and unlikely) frictions driving such behavior. This paper was accepted by Bo Becker, finance. Funding: R. Pinto acknowledges financial support from the Lancaster University Management School Pump Prime Program. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02928 .",
+   "url": "https://doi.org/10.1287/mnsc.2025.02928",
+   "score": 12
+  },
+  {
+   "doi": "10.1002/hrm.70106",
+   "title": "The Efficiency Trap of Agentic AI in Human Resource Management",
+   "authors": "Miles M. Yang",
+   "journal": "Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-10-26",
+   "abstract": "Agentic AI transforms HRM from data‐driven support to autonomous execution. Organizations deploy these recursive workflows to eliminate human implementation variance, yet we challenge the assumption that such alignment remains optimal. Drawing on Weick's theory of loose coupling, we argue that delegating HR execution to agentic AI creates algorithmic tight coupling. While this generates immediate hyper‐fit, the removal of strategic slack leads to structural calcification, compromising organizational resilience during polycrises. Human line managers provide a critical buffer, enabling the sensemaking necessary to absorb systemic shocks. In contrast, agentic AI workflows governed by instrumental rationality lack the value rationality required for complex organizing. We propose a governance framework to reconcile machine‐driven consistency with the human stewardship required to preserve long‐term organizational adaptability.",
+   "url": "https://doi.org/10.1002/hrm.70106",
+   "score": 12
+  },
+  {
+   "doi": "10.1111/irel.70050",
+   "title": "How Peer Working Hours Shape Individual Preferences: Experimental Evidence From Germany",
+   "authors": "Zarah Westrich",
+   "journal": "Industrial Relations",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-23",
+   "abstract": "This study examines how colleagues' working hours influence individual working hours preferences. We conducted a representative survey experiment among German employees in 2024, in which participants received randomized information about colleagues' working hours. We combine the survey experiment with quantitative and LLM‐based text analysis of an open‐ended question. Colleagues' hours causally influence stated preferences, yet respondents' explanations focus on personal reasons. This shows that social factors influence working time preferences alongside the individual considerations that respondents most frequently identify. Our findings highlight the importance of collective action for working‐time policy and reveal methodological considerations for studying labor supply preferences.",
+   "url": "https://doi.org/10.1111/irel.70050",
+   "score": 12
+  },
+  {
+   "doi": "10.1002/hrm.70108",
+   "title": "Job Crafting, Disability, and HRM Co‐Creation: An Integrative Review",
+   "authors": "Haley R. Cobb, Rachel S. Rauvola, Gwendolyn Paige Watson, Kelly P. Gabriel, Jenna A. Van Fossen, Sydney M. Roux",
+   "journal": "Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-12-03",
+   "abstract": "Globally, over one billion people have a disability, and people with disabilities are more likely to be unemployed or underemployed than people who are not presently disabled. People with disabilities face numerous difficulties at work, including a lack of accessible workplaces and challenges in accessing policies designed to support them. HRM has the formal responsibility and structural power to support people with disabilities, but often fails to meet disability‐related needs fully. Individually driven efforts, such as job crafting, may provide additional support for people with disabilities, and HRM can learn from people with disabilities to improve itself through HR co‐creation. We present an integrative review of job crafting for people with disabilities through the lens of HRM. Based on these findings, we introduce work‐health crafting to extend traditional job crafting theory to better incorporate disability‐focused crafting. We further integrate findings from our review with the theory of HR co‐creation to demonstrate how individuals and organizations can collaboratively create improved HRM for people with disabilities, effectively considering people with disabilities as key stakeholders in improving HRM for all. Our review provides actionable solutions for creating more accessible, inclusive HRM for people with disabilities.",
+   "url": "https://doi.org/10.1002/hrm.70108",
+   "score": 11
+  },
+  {
+   "doi": "10.1257/aeri.20250426",
+   "title": "The Lasting Effects of Working While in School: A Long-Term Follow-Up",
+   "authors": "Mery Ferrando, Noemí Katzkowicz, Thomas Le Barbanchon, Diego Ubfal",
+   "journal": "AER: Insights",
+   "tier": "B",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-01",
+   "abstract": "This paper provides the first experimental evidence on the long-term effects of work-study programs, leveraging a randomized lottery design from a national program in Uruguay. Participation leads to a persistent 11 percent increase in formal labor earnings seven years after the program, driven by a 4 percent increase in the monthly probability of being employed and a 6 percent increase in monthly wages. Effects are significantly larger for men, while remaining positive for women. The program is highly cost-effective, outperforming most job training programs and reaching levels comparable to early-childhood investments. (JEL D44, I21, I26, J13, J24, J31, O15)",
+   "url": "https://doi.org/10.1257/aeri.20250426",
+   "score": 11
+  },
+  {
+   "doi": "10.1080/09585192.2026.2766399",
+   "title": "Promotion hidden rules and employees’ reactions: The role of procedural justice, ownership, and psychological legitimacy",
+   "authors": "Xueling Fan, Jun Liu, Ye Li, Chao Liu, Li Zhu",
+   "journal": "International Journal of Human Resource Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "HRM",
+   "date": "2026-11-27",
+   "abstract": "",
+   "url": "https://doi.org/10.1080/09585192.2026.2766399",
+   "score": 11
+  },
+  {
+   "doi": "10.1093/qje/qjag056",
+   "title": "Firms’ Perceived Cost of Capital",
+   "authors": "Niels Joachim Gormsen, Kilian Huber",
+   "journal": "Quarterly Journal of Economics",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-26",
+   "abstract": "We analyze firms’ perceptions of their cost of capital using hand-collected data. The perceived cost of capital is associated with the allocation of capital across firms. In a model with inefficient financial markets, firms can maximize their current market value by setting their perceived cost of capital equal to the expected returns on their debt and equity. In the data, little variation in firms’ perceived cost of capital can be justified by variation in expected returns, suggesting that firms do not follow this market-value maximization benchmark. Alternatively, firms may aim to maximize their “fair value” corrected for financial market inefficiencies. In the data, a fair-value benchmark (based on the CAPM) can justify half the variation in the perceived cost of capital. However, most of the variation can be justified by the beliefs of financial analysts about expected returns. Using a quantitative model, we find that the observed distortions in the perceived cost of capital can substantially impact capital allocation and thereby reduce aggregate productivity.",
+   "url": "https://doi.org/10.1093/qje/qjag056",
+   "score": 11
+  },
+  {
+   "doi": "10.1007/s00148-026-01230-7",
+   "title": "The mental health effects of minimum wage policies: evidence from China",
+   "authors": "Yanan Li, Chunbing Xing, Yifan Xu",
+   "journal": "Journal of Population Economics",
+   "tier": "C",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-26",
+   "abstract": "",
+   "url": "https://doi.org/10.1007/s00148-026-01230-7",
+   "score": 11
+  },
+  {
+   "doi": "10.1287/msom.2025.0617",
+   "title": "Tax-induced Corporate In-kind Donations: Equilibrium Analysis and Policy Design",
+   "authors": "Lusheng Shao, Nan Zhang, Baozhuang Niu, H. Sebastian Heese",
+   "journal": "Manufacturing & Service Operations Management",
+   "tier": "C",
+   "lane": "journal",
+   "field": "insider",
+   "date": "2026-11-26",
+   "abstract": "Problem definition: Food-sector firms often make in-kind donations to help alleviate food insecurity. For example, major retailers such as Walmart and Kroger routinely donate products to food banks. To encourage such donations, many governments offer tax incentives to donor firms. We examine how tax incentives affect firms’ operational and donation decisions, profits and consumer surplus, and we investigate the optimal design of such incentives. Methodology/results: We develop an analytical model to study a firm’s operational and in-kind donation decisions under capacity constraints, in a setting where consumers with heterogeneous valuations can either purchase a product from the firm or attempt to obtain a donated product from charitable organizations. Among other findings, we identify a threshold of the tax incentive rate above which the firm is willing to donate. While the firm always benefits from more generous incentives, consumer surplus follows a U-shaped relationship with respect to the incentive rate: a moderate incentive may result in lower consumer surplus than no incentive at all. Further, the optimal tax policy depends on the government’s emphasis on social welfare, with donation tax incentives becoming desirable only when sufficient weight is placed on social welfare. These findings remain robust when accounting for competition from fringe firms and consumer heterogeneity in the acceptance of donated products. Finally, as an alternative policy intervention, government’s direct market entry can be optimal at intermediate levels of social welfare concern. Managerial implications: Our results provide guidance for governments that design tax policies to incentivize in-kind donations and alleviate food insecurity. Importantly, our results suggest that donation ",
+   "url": "https://doi.org/10.1287/msom.2025.0617",
+   "score": 11
+  },
+  {
+   "doi": "10.1086/745133",
+   "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
+   "authors": "Tobias Broer, Alexandre N Kohlhas, Kurt Mitman, Kathrin Schlafmann",
+   "journal": "Journal of Political Economy",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-01",
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745133",
+   "score": 3
+  },
+  {
+   "doi": "10.1093/restud/rdag124",
+   "title": "Fertility and Family Leave Policies in Germany: Optimal Policy Design in a Dynamic Framework",
+   "authors": "Hanna Wang",
+   "journal": "Review of Economic Studies",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-10",
+   "abstract": "I develop and estimate a life-cycle discrete-choice model of fertility and female labour supply to study the optimal design of a range of child-related policies. First, I examine two German reforms that introduced wage-contingent parental leave payments and expanded access to low-cost public childcare. I find that both reforms raised completed fertility, with the parental leave reform having a particularly strong impact on highly educated women. Second, I solve for a budget-neutral optimal policy portfolio that maximizes either aggregate welfare or fertility, while ensuring that welfare and fertility do not decline for any education group. I consider four prominent child subsidies as well as the degree of tax jointness. My results show that optimal policy has the potential to increase welfare by 0.5% or fertility by 5.7%. While the solutions are qualitatively similar, they prioritize different policy instruments depending on the specific objective being targeted.",
+   "url": "https://doi.org/10.1093/restud/rdag124",
+   "score": 8
+  },
+  {
+   "doi": "10.3982/ecta19299",
+   "title": "Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups",
+   "authors": "Mert Demirer",
+   "journal": "Econometrica",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026",
+   "abstract": "I develop a new method for estimating production functions with labor‐augmenting technology and apply it to markup estimation. The method imposes limited parametric restrictions and generalizes prior approaches that rely on the CES production function. I first extend the canonical Olley–Pakes framework assumptions to multidimensional productivity and then develop an identification strategy based on a control variable approach and first‐order conditions. I use this method to estimate output elasticities and markups in manufacturing industries in the US and four developing countries. I find that neglecting labor‐augmenting productivity underestimates capital elasticity, overestimates variable input elasticity, and overestimates markups in all countries.",
+   "url": "https://doi.org/10.3982/ecta19299",
+   "score": 7
+  },
+  {
+   "doi": "10.1257/aer.20240168",
+   "title": "Investment, Emissions, and Reliability in Electricity Markets",
+   "authors": "Jonathan T. Elliott",
+   "journal": "American Economic Review",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-12-01",
+   "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
+   "url": "https://doi.org/10.1257/aer.20240168",
+   "score": 3
+  },
+  {
+   "doi": "10.1093/restud/rdag129",
+   "title": "Limits of Disclosure in Search Markets",
+   "authors": "Raphael Boleslavsky, Silvana Krasteva",
+   "journal": "Review of Economic Studies",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-23",
+   "abstract": "This paper examines competitive information disclosure in search markets with a mix of selective consumers, who search costlessly, and casual consumers, who incur positive search costs. Selective consumers incentivize truthful disclosure; casual consumers, concealment. With both types, the equilibrium features partial disclosure, which persists despite intense competition. Casual consumers may search actively, but only in small markets. While selective consumers benefit from increased competition, casual consumers may be harmed. Changes in search costs have non-monotone effects: the equilibrium approaches full disclosure as the cost approaches zero or the mean valuation. When costs are high, further increases raise equilibrium informativeness and the welfare of selective consumers, while reducing the welfare of casual consumers.",
+   "url": "https://doi.org/10.1093/restud/rdag129",
+   "score": 4
+  },
+  {
+   "doi": "10.1086/745091",
+   "title": "Deterrence or Backlash? Arrests and the Dynamics of Domestic Violence",
+   "authors": "Sofia Amaral, Gordon B. Dahl, Timo Hener, Victoria Kaiser, Helmut Rainer",
+   "journal": "Journal of Political Economy",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-20",
+   "abstract": "",
+   "url": "https://doi.org/10.1086/745091",
+   "score": 3
+  },
+  {
+   "doi": "10.1086/744914",
+   "title": "Two-Sided Search in International Markets",
+   "authors": "Jonathan Eaton, David Jinkins, James Tybout, Daniel Yi Xu",
+   "journal": "Journal of Political Economy",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-11",
+   "abstract": "",
+   "url": "https://doi.org/10.1086/744914",
+   "score": 3
+  },
+  {
+   "doi": "10.3982/ecta22545",
+   "title": "An Exact t ‐Test",
+   "authors": "Guillaume A. Pouliot",
+   "journal": "Econometrica",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026",
+   "abstract": "Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.",
+   "url": "https://doi.org/10.3982/ecta22545",
+   "score": 3
+  },
+  {
+   "doi": "10.3982/ecta23921",
+   "title": "Coalitions in Repeated Games",
+   "authors": "S. Nageeb Ali, Ce Liu",
+   "journal": "Econometrica",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026",
+   "abstract": "This paper proposes a framework and solution concept for repeated coalitional behavior. We model history‐dependent schemes that use continuation promises and punishments to deter coalitions from blocking. We evaluate the effectiveness of these schemes with and without transferable utility, and apply the framework to study the implications of wage transparency in labor markets.",
+   "url": "https://doi.org/10.3982/ecta23921",
+   "score": 8
+  },
+  {
+   "doi": "10.1093/restud/rdag127",
+   "title": "Taxing Homeowners Who Can't or Won't Borrow",
+   "authors": "Francis Wong",
+   "journal": "Review of Economic Studies",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-11-23",
+   "abstract": "Using high-frequency administrative data covering millions of US homeowners, I document three novel facts about homeowner responses to property tax increases driven by rising home values. First, non-migrating homeowners cut consumption, exhibit financial distress, and do not borrow against their higher home values. Second, heterogeneity analysis shows that consumption responses do not vary by liquidity, consistent with savings target behavior. In contrast, distress responses are concentrated among liquidity-constrained homeowners. Many homeowners report being debt averse and therefore unwilling to borrow in order to avoid illiquidity and distress. Third, tax hikes induce migration—partly by displacing illiquid homeowners—but do not accelerate neighborhood change. A simple welfare framework reveals that the largest costs of property taxes arise from financial distress, suggesting welfare gains from policies that limit taxes for liquidity-constrained households.",
+   "url": "https://doi.org/10.1093/restud/rdag127",
+   "score": 3
+  },
+  {
+   "doi": "10.1086/744482",
+   "title": "Buying Data from Consumers: The Impact of Monitoring in U.S. Auto Insurance",
+   "authors": "Yizhou Jin, Shoshana Vasserman",
+   "journal": "Journal of Political Economy",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-13",
+   "abstract": "",
+   "url": "https://doi.org/10.1086/744482",
+   "score": 3
+  },
+  {
+   "doi": "10.1093/restud/rdag114",
+   "title": "Conversations at Scale: Robust AI-Led Interviews",
+   "authors": "Friedrich Geiecke, Xavier Jaravel",
+   "journal": "Review of Economic Studies",
+   "tier": "A",
+   "lane": "journal",
+   "field": "econ",
+   "date": "2026-10-27",
+   "abstract": "The advent of large language models (LLMs) creates new opportunities to conduct qualitative interviews at scale, with thousands of respondents, thereby bridging qualitative and quantitative methods. We develop a simple, versatile approach for researchers to run AI-led qualitative interviews, including voice interviews. We assess its robustness by drawing comparisons to human experts and with several respondent-based quality metrics. The versatility of the approach is illustrated through four broad classes of applications: eliciting key factors in decision making, political views, subjective mental states, and mental models of the effects of public policies. High performance ratings are obtained in all of these domains. Our applications highlight the potential of AI-led interviews as a tool for measurement, hypothesis generation, and discovering mechanisms.",
+   "url": "https://doi.org/10.1093/restud/rdag114",
+   "score": 3
+  }
+ ]
+}

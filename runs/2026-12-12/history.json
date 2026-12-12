@@ -1,0 +1,49 @@
+{
+ "picked": [
+  {
+   "date": "2026-12-07",
+   "doi": "10.1287/mnsc.2025.03138",
+   "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+   "journal": "Management Science",
+   "tags": [
+    "報酬設計",
+    "リテンション・ボーナス",
+    "早期退職",
+    "離職",
+    "労働者のソーティング",
+    "公共部門"
+   ],
+   "field": "personnel"
+  },
+  {
+   "date": "2026-12-10",
+   "doi": "10.1093/restud/rdag096",
+   "title": "Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality",
+   "journal": "Review of Economic Studies",
+   "tags": [
+    "採用",
+    "管理職の意思決定",
+    "ジェンダー格差",
+    "上司の態度",
+    "自然実験",
+    "昇進"
+   ],
+   "field": "personnel"
+  },
+  {
+   "date": "2026-12-11",
+   "doi": "10.1093/restud/rdag134",
+   "title": "Job Levels and Wages",
+   "journal": "Review of Economic Studies",
+   "tags": [
+    "職務等級",
+    "賃金構造",
+    "企業内キャリア",
+    "ジェンダー賃金格差",
+    "年功・勤続",
+    "雇用主のジョブ設計"
+   ],
+   "field": "insider"
+  }
+ ]
+}
