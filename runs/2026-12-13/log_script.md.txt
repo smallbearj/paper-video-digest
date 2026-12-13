@@ -1,0 +1,5 @@
+`plan.md`、`video.json`、`mail_body.md` を作成しました。`video.json` は jq で構造を点検済みです。
+
+done
+
+--- stderr ---
