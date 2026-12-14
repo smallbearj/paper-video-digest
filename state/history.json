@@ -59,6 +59,21 @@
     "リテンション"
    ],
    "field": "personnel"
+  },
+  {
+   "date": "2026-12-13",
+   "doi": "10.1093/qje/qjag054",
+   "title": "Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data",
+   "journal": "Quarterly Journal of Economics",
+   "tags": [
+    "労働組合",
+    "賃金プレミアム",
+    "企業間賃金格差",
+    "AKM固定効果",
+    "レント分配",
+    "労使交渉"
+   ],
+   "field": "other"
   }
  ]
 }

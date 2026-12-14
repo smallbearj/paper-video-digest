@@ -1,0 +1,24 @@
+{
+ "doi": "10.1093/qje/qjag059",
+ "title": "Earnings Instability",
+ "authors": "Peter Ganong, Pascal Noel, Christina Patterson, Joseph Vavra, Alexander Weinberg",
+ "journal": "Quarterly Journal of Economics",
+ "year": 2026,
+ "lane": "journal",
+ "field": "insider",
+ "topic_tags": ["報酬の変動", "時給・月給", "労働時間の変動", "所得リスク", "離職", "時間給労働者"],
+ "why_selected": "「なぜ会社は、毎月の手取りを安定させてくれないのか」という働く人の痛みに直結し、日常の疑問に言い換えやすい。素朴な説明（賃金率が動くから）を、実際は企業主導の労働時間の変動が大半という結果で崩せる。日本でも時給・シフト制と月給制の差、残業代、毎月勤労統計などと接続できる。過去5本（ボーナス・内部昇進・職務等級・組合プレミアム等）と重複せず、月次の所得リスクと離職という新しいテーマになる。QJE掲載で、NBER WP 34227・BFI WP・Princeton版のワーキングペーパー全文も入手できる。",
+ "scores": [
+  {"doi": "10.1093/qje/qjag059", "title": "Earnings Instability", "total": 27, "note": "テーマ適合4/新しさ5/識別4/意外性5/見せやすさ5/非重複5。月次の給与データで年次データに隠れた変動を示す。変動の大半は企業が決める労働時間で、低所得の時給労働者ほど大きく、離職も増える。WP全文あり。"},
+  {"doi": "10.1002/hrm.70110", "title": "Who Will be Assigned Unreasonable Tasks by Supervisors: A Conjoint Survey Experiment", "total": 20, "note": "「なぜ上司は、できる人ほど無茶な仕事を振るのか」と言い換えやすい。ただし仮想プロフィールへの回答で、実際の行動データではなく外的妥当性が弱い。全文の入手も不確か。"},
+  {"doi": "10.1002/smj.70133", "title": "Pay-for-prominence", "total": 19, "note": "多国籍企業内の準実験。ネットワーク上の目立ち具合に報酬を払うと離職が増える。意外性はあるが、日本の統計との接続が弱く、一般の働く人の痛みにもなりにくい。"},
+  {"doi": "10.1257/aer.20240766", "title": "Union Bargaining Power and the Amenity-Wage Trade-Off", "total": 19, "note": "識別は明快だが、直近の組合プレミアム論文（12/13）とテーマが近く、連続を避ける。"},
+  {"doi": "10.1257/aeri.20250406", "title": "Bonus Question: How Does Flexible Incentive Pay Affect Unemployment Dynamics?", "total": 17, "note": "理論モデル中心で、動画の具体例や図を作りにくい。ボーナス（12/7）とも近い。"},
+  {"doi": "10.1177/00197939261491848", "title": "Workers' Perceptions in Concentrated Labor Markets", "total": 17, "note": "イタリアのデータでTSLSを使う。労働市場の集中度が満足度を下げるという結果は面白いが、因果の見せ方が弱く、組合論文とも近い。"},
+  {"doi": "10.1093/jeea/jvag070", "title": "The Scope of Statistical Discrimination", "total": 17, "note": "統計的差別の実験で、情報があれば信念が消える点は面白い。ただし性別差の話は、直近の「Daddy's Girl」（12/10）とやや近い。"},
+  {"doi": "10.1287/mnsc.2024.07082", "title": "Contest or Contract", "total": 15, "note": "オンライン労働市場の設計比較。働く人の痛みとしては限定的。"},
+  {"doi": "10.3386/w35950", "title": "Training Your Replacement: Worker Incentives and the Pace of Automation", "total": 15, "note": "理論中心のWP。日本の統計への接続が弱い。"}
+ ],
+ "access": {"level": "WP版全文", "urls": ["https://www.nber.org/papers/w34227", "https://doi.org/10.3386/w34227", "https://economics.princeton.edu/wp-content/uploads/2025/07/2025-08-20-earnings-instability.pdf", "https://bfi.uchicago.edu/working-papers/earnings-instability/", "https://doi.org/10.1093/qje/qjag059"]},
+ "video_angle": "月給は同じ約束なのに、時給の人の手取りは毎月9%も動く。賃金率はほとんど動かず、動かしているのは会社が決める労働時間だという謎を軸にする。「なぜ会社は、毎月の手取りを安定させてくれないのか」を、日本の時給・シフト制や月給制との比較で調べる。"
+}
