@@ -86,3 +86,32 @@ RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 9pm (Asi
 RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 9pm (Asia/Tokyo)
 
 
+[23:40:04] === fetch ===
+[23:40:04] 候補 92 件
+[23:40:04] === pick ===
+[23:40:04] 選定: Quarterly Journal of Economics | Earnings Instability
+[23:40:04] === research ===
+[23:40:04] claude実行: research.md (effort=max)
+[00:02:08] 調査 失敗(1/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 3:10am (Asia/Tokyo)
+
+[00:02:28] claude実行: research.md (effort=max)
+[00:02:29] 調査 失敗(2/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 3:10am (Asia/Tokyo)
+
+[00:02:49] 失敗 step=research: claude失敗 rc=1: You've hit your 5-hour limit · resets 3:10am (Asia/Tokyo)
+
+[00:02:49] Traceback (most recent call last):
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 167, in main
+    retry(lambda k: (claude("research.md", run, log, timeout=4200, effort="max"), need(run, "dossier.md")), 2, log, "調査")
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 68, in retry
+    raise last
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 63, in retry
+    return fn(k)
+           ^^^^^
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 167, in <lambda>
+    retry(lambda k: (claude("research.md", run, log, timeout=4200, effort="max"), need(run, "dossier.md")), 2, log, "調査")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 48, in claude
+    raise RuntimeError(f"claude失敗 rc={r.returncode}: {(r.stderr or r.stdout or '')[-500:]}")
+RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 3:10am (Asia/Tokyo)
+
+
