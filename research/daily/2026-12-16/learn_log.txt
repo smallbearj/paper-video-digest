@@ -1,0 +1,5 @@
+[17:04:30] 調査: title
+[17:04:30] claude実行: learn.md (effort=high)
+[17:08:26] claude実行: merge.md (effort=medium)
+[17:08:56] ノウハウ集を更新
+[17:08:56] 完了
