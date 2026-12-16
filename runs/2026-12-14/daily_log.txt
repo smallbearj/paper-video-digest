@@ -173,3 +173,28 @@ RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 3:10am (
 RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 3:10am (Asia/Tokyo)
 
 
+[17:56:01] === fetch ===
+[17:56:01] 候補 92 件
+[17:56:01] === pick ===
+[17:56:01] 選定: Quarterly Journal of Economics | Earnings Instability
+[17:56:01] === research ===
+[17:56:01] claude実行: research.md (effort=max)
+[18:33:37] === script ===
+[18:33:37] claude実行: script.md (effort=high)
+[19:05:01] === review ===
+[19:05:01] claude実行: review.md (effort=max)
+[19:05:40] 査読スキップ(失敗): claude失敗 rc=1: You've hit your 5-hour limit · resets 10pm (Asia/Tokyo)
+
+[19:05:40] === check ===
+[19:05:40] 検証NG: 『つまり』による数字の言い換えが少ない(0回)。数字ごとに自然頻度(10人に1人など)へ言い換える
+[19:05:40] claude実行: review.md (effort=medium)
+[19:05:41] 失敗 step=check: claude失敗 rc=1: You've hit your 5-hour limit · resets 10pm (Asia/Tokyo)
+
+[19:05:41] Traceback (most recent call last):
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 195, in main
+    claude("review.md", run, log, "\n# 追加の修正依頼\n`video.json` に次の機械検証エラーがあります。これだけを直してください(ファイルを直接Editし、他は変えない)。review.md は書かなくてよい。\n"
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 48, in claude
+    raise RuntimeError(f"claude失敗 rc={r.returncode}: {(r.stderr or r.stdout or '')[-500:]}")
+RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 10pm (Asia/Tokyo)
+
+
