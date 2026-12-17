@@ -1,0 +1,87 @@
+{
+ "picked": [
+  {
+   "date": "2026-12-07",
+   "doi": "10.1287/mnsc.2025.03138",
+   "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+   "journal": "Management Science",
+   "tags": [
+    "報酬設計",
+    "リテンション・ボーナス",
+    "早期退職",
+    "離職",
+    "労働者のソーティング",
+    "公共部門"
+   ],
+   "field": "personnel"
+  },
+  {
+   "date": "2026-12-10",
+   "doi": "10.1093/restud/rdag096",
+   "title": "Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality",
+   "journal": "Review of Economic Studies",
+   "tags": [
+    "採用",
+    "管理職の意思決定",
+    "ジェンダー格差",
+    "上司の態度",
+    "自然実験",
+    "昇進"
+   ],
+   "field": "personnel"
+  },
+  {
+   "date": "2026-12-11",
+   "doi": "10.1093/restud/rdag134",
+   "title": "Job Levels and Wages",
+   "journal": "Review of Economic Studies",
+   "tags": [
+    "職務等級",
+    "賃金構造",
+    "企業内キャリア",
+    "ジェンダー賃金格差",
+    "年功・勤続",
+    "雇用主のジョブ設計"
+   ],
+   "field": "insider"
+  },
+  {
+   "date": "2026-12-12",
+   "doi": "10.1287/orsc.2024.19538",
+   "title": "Democratic Organizing and Contemporary Managerial Talent Markets: Internal Promotion or External Hiring?",
+   "journal": "Organization Science",
+   "tags": [
+    "内部昇進",
+    "外部採用",
+    "内部労働市場",
+    "従業員代表(労働者取締役)",
+    "管理職登用",
+    "リテンション"
+   ],
+   "field": "personnel"
+  },
+  {
+   "date": "2026-12-13",
+   "doi": "10.1093/qje/qjag054",
+   "title": "Why Do Union Jobs Pay More? New Evidence from Matched Employer-Employee Data",
+   "journal": "Quarterly Journal of Economics",
+   "tags": [
+    "労働組合",
+    "賃金プレミアム",
+    "企業間賃金格差",
+    "AKM固定効果",
+    "レント分配",
+    "労使交渉"
+   ],
+   "field": "other"
+  },
+  {
+   "date": "2026-12-16",
+   "doi": "10.1257/aeri.20250406",
+   "title": "Bonus Question: How Does Flexible Incentive Pay Affect Unemployment Dynamics?",
+   "journal": "AER: Insights",
+   "tags": [],
+   "field": "econ"
+  }
+ ]
+}
