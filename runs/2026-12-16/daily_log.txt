@@ -179,3 +179,32 @@ RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 10pm (As
 RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 1:20pm (Asia/Tokyo)
 
 
+[10:52:38] === fetch ===
+[10:52:38] 候補 92 件
+[10:52:38] === pick ===
+[10:52:38] 選定: AER: Insights | Bonus Question: How Does Flexible Incentive Pay Affect Unemployment Dynamics?
+[10:52:38] === research ===
+[10:52:38] === script ===
+[10:52:38] claude実行: script.md (effort=high)
+[10:52:39] 台本 失敗(1/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 1:20pm (Asia/Tokyo)
+
+[10:52:59] claude実行: script.md (effort=high)
+[10:53:00] 台本 失敗(2/2): claude失敗 rc=1: You've hit your 5-hour limit · resets 1:20pm (Asia/Tokyo)
+
+[10:53:20] 失敗 step=script: claude失敗 rc=1: You've hit your 5-hour limit · resets 1:20pm (Asia/Tokyo)
+
+[10:53:20] Traceback (most recent call last):
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 174, in main
+    retry(do, 2, log, "台本")
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 68, in retry
+    raise last
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 63, in retry
+    return fn(k)
+           ^^^^^
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 171, in do
+    claude("script.md", run, log, timeout=3000, effort="high")
+  File "/home/runner/work/paper-video-digest/paper-video-digest/pipeline/daily.py", line 48, in claude
+    raise RuntimeError(f"claude失敗 rc={r.returncode}: {(r.stderr or r.stdout or '')[-500:]}")
+RuntimeError: claude失敗 rc=1: You've hit your 5-hour limit · resets 1:20pm (Asia/Tokyo)
+
+
